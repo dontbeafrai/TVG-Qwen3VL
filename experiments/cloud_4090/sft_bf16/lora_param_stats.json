@@ -1,0 +1,23 @@
+{
+  "total_params": 2133954560,
+  "trainable_params": 6422528,
+  "trainable_ratio_pct": 0.301,
+  "breakdown": {
+    "vision_encoder": {
+      "total": 306242560,
+      "trainable": 0
+    },
+    "projector_merger": {
+      "total": 100714496,
+      "trainable": 0
+    },
+    "lora_adapters": {
+      "total": 6422528,
+      "trainable": 6422528
+    },
+    "lm_backbone": {
+      "total": 1720574976,
+      "trainable": 0
+    }
+  }
+}

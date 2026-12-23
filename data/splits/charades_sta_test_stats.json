@@ -1,0 +1,31 @@
+{
+  "num_annotations": 257,
+  "num_unique_videos": 93,
+  "videos_present_on_disk": 257,
+  "video_duration_sec": {
+    "mean": 30.84,
+    "median": 30.8,
+    "min": 10.5,
+    "max": 58.84
+  },
+  "moment_duration_sec": {
+    "mean": 8.36,
+    "median": 7.27,
+    "min": 2.5,
+    "max": 24.3
+  },
+  "moment_duration_buckets": {
+    "<3s": 3,
+    "3-10s": 187,
+    ">10s": 67
+  },
+  "dropped_count": 3463,
+  "dropped_reasons": {
+    "missing_video": 3412,
+    "exceeds_duration": 51
+  },
+  "dataset": "charades_sta",
+  "split": "test",
+  "source_annotation": "data\\annotations\\charades_sta\\charades_sta_test.txt",
+  "video_check_enabled": true
+}

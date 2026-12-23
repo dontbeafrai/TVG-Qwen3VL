@@ -1,0 +1,301 @@
+﻿video_id,dataset,action_category,duration,query,gt_start,gt_end,pred_start,pred_end,json_valid,time_valid,error_type,tiou,qvh_multi_window_tiou,mean_boundary_error_sec,num_frames,latency_sec,peak_vram_mb
+3MSZA,Charades-STA,light/door/window,31.0,person turn a light on.,24.3,30.4,23.0,29.0,True,True,,0.6351,,1.35,32,5.1201,4566.9
+KVXJ9,Charades-STA,walk/run/enter,30.7667,a person watches another run up some stairs.,1.0,11.0,0.0,11.0,True,True,,0.9091,,0.5,32,2.7647,4522.5
+F7TG5,Charades-STA,hold/pick/put,21.1,person they throw their clothes on to a nearby desk.,6.9,13.1,10.0,16.0,True,True,,0.3407,,3.0,22,2.786,4398.4
+9JZO2,Charades-STA,eat/drink/cook,35.8194,a person is in a entryway eating a sandwich.,0.0,15.1,0.0,15.0,True,True,,0.9934,,0.05,32,2.7799,4559.7
+V1WN7,Charades-STA,sit/stand/lie,36.0333,person sitting on bed.,0.0,15.9,0.0,17.0,True,True,,0.9353,,0.55,32,2.8676,4566.5
+I7AS7,Charades-STA,open/close,30.6059,the person opens the bag.,0.5,6.4,0.0,5.0,True,True,,0.7031,,0.95,32,2.802,4559.1
+V2GC9,Charades-STA,open/close,30.6,person opening a pantry door.,11.3,21.1,0.0,13.0,True,True,,0.0806,,9.7,32,2.8852,4566.2
+2P7A9,Charades-STA,other,36.1027,person looking at the picture for a second.,26.9,31.6,1.0,13.0,True,True,,0.0,,22.25,32,2.9364,4566.7
+QUXYH,Charades-STA,other,30.724,a person snuggles with a blanket.,0.0,10.0,0.0,15.0,True,True,,0.6667,,2.5,32,2.8358,4559.3
+XMYXI,Charades-STA,other,40.2667,person he begins to laugh at something.,10.1,15.5,0.0,17.0,True,True,,0.3176,,5.8,32,2.7549,4559.3
+WKPQ3,Charades-STA,phone/book/screen,32.1154,person they talk on the phone.,15.8,28.7,1.0,12.0,True,True,,0.0,,15.75,32,2.8371,4561.9
+FYYFX,Charades-STA,open/close,31.0333,person opens a window.,2.0,11.2,1.0,10.0,True,True,,0.7843,,1.1,32,2.896,4566.0
+6ZWSU,Charades-STA,hold/pick/put,30.6041,person puts the books down.,1.4,7.2,1.0,7.0,True,True,,0.9032,,0.3,32,2.9496,4566.2
+8MQH6,Charades-STA,open/close,33.1292,a person opens up the closet.,0.0,8.1,0.0,11.0,True,True,,0.7364,,1.45,32,2.8671,4566.4
+KERO6,Charades-STA,hold/pick/put,40.1336,the person puts some food onto a pan.,11.4,16.9,13.0,29.0,True,True,,0.2216,,6.85,32,2.9796,4566.8
+UM5II,Charades-STA,other,33.7578,a person is sneezing on the medicine.,0.9,7.7,1.0,11.0,True,True,,0.6634,,1.7,32,2.948,4566.8
+6IOV0,Charades-STA,phone/book/screen,30.5305,person working on a laptop.,0.0,13.1,0.0,5.0,True,True,,0.3817,,4.05,32,2.7442,4566.2
+Q3BCC,Charades-STA,open/close,42.1667,person trying to close the door.,0.0,6.8,0.0,10.0,True,True,,0.68,,1.6,32,2.9286,4566.5
+3J9L5,Charades-STA,eat/drink/cook,29.8298,a person is eating.,1.0,6.6,0.0,10.0,True,True,,0.56,,2.2,30,2.8266,4539.9
+B1AMA,Charades-STA,clean/dress,37.4541,person dresses in pajamas.,21.0,35.7,12.0,20.0,True,True,,0.0,,12.35,32,2.9362,4560.0
+TAQ25,Charades-STA,open/close,27.9667,the person closes the laptop screen.,11.6,17.7,10.0,16.0,True,True,,0.5714,,1.65,28,2.9116,4510.0
+BFCU9,Charades-STA,eat/drink/cook,17.5,a person eats something from a jar.,0.2,5.3,0.0,9.0,True,True,,0.5667,,1.95,18,2.6298,4369.0
+L5YHH,Charades-STA,open/close,36.4804,person opens the closet.,17.3,35.4,26.0,33.0,True,True,,0.3867,,5.55,32,2.9557,4554.8
+5B9XE,Charades-STA,light/door/window,32.1213,person turns the light off.,18.7,29.0,18.0,24.0,True,True,,0.4818,,2.85,32,2.9414,4554.8
+VAV4C,Charades-STA,eat/drink/cook,47.1667,person repeats the process until he is finished with both.,13.8,23.5,1.0,12.0,True,True,,0.0,,12.15,32,2.846,4555.7
+86E2E,Charades-STA,hold/pick/put,19.8894,person holds a pillow.,1.3,8.4,0.0,10.0,True,True,,0.71,,1.45,20,2.7423,4391.9
+OVD84,Charades-STA,light/door/window,30.7,person turns on a light.,4.1,10.8,4.0,10.0,True,True,,0.8676,,0.45,32,2.8516,4527.1
+TDAY1,Charades-STA,phone/book/screen,34.3333,person working on a laptop.,0.0,16.6,0.0,29.0,True,True,,0.5724,,6.2,32,2.8562,4527.1
+NO1GJ,Charades-STA,clean/dress,25.3333,person their other clothes into the washer.,15.9,25.3333,10.0,17.0,True,True,,0.0717,,7.1167,26,2.9251,4446.2
+TJZ0P,Charades-STA,hold/pick/put,17.7333,person takes a bite of food.,8.5,14.2,10.0,17.73,True,True,,0.455,,2.515,18,2.9695,4368.9
+NI15V,Charades-STA,walk/run/enter,30.6333,the person in the doorway walks away holding the towel.,18.5,25.4,14.0,22.0,True,True,,0.307,,3.95,32,2.9599,4527.6
+RQRRD,Charades-STA,walk/run/enter,46.5357,a person runs into the the living room.,0.0,4.8,0.0,5.0,True,True,,0.96,,0.1,32,2.7678,4566.0
+L39A4,Charades-STA,sit/stand/lie,37.4667,a person sits on the floor reading a book.,0.6,7.8,2.0,12.0,True,True,,0.5088,,2.8,32,2.818,4525.8
+KY2KA,Charades-STA,hold/pick/put,36.4653,one person takes a book from a wardrobe.,3.7,9.5,0.0,10.0,True,True,,0.58,,2.1,32,2.8495,4566.0
+UY0SK,Charades-STA,hold/pick/put,26.7964,the person takes a bite out of the sandwich.,13.2,18.1,19.5,26.8,True,True,,0.0,,7.5,28,2.9125,4500.5
+URK3G,Charades-STA,walk/run/enter,31.0667,another person runs in with homework.,5.9,11.6,5.0,12.0,True,True,,0.8143,,0.65,32,2.8709,4566.2
+61IVZ,Charades-STA,open/close,25.1176,person closes the door.,2.6,9.2,4.0,11.0,True,True,,0.619,,1.6,26,2.8086,4473.5
+ZMY8M,Charades-STA,open/close,30.6889,person opening a cabinet in a kitchen.,19.8,25.5,17.8,29.9,True,True,,0.4711,,3.2,32,2.9682,4556.0
+AX46Z,Charades-STA,sit/stand/lie,31.7769,a person is awakening in their bed.,1.2,7.2,0.0,11.0,True,True,,0.5455,,2.5,32,2.8443,4566.3
+SJ51G,Charades-STA,open/close,30.9749,a person opens a door.,9.9,18.9,10.0,16.0,True,True,,0.6667,,1.5,32,3.0103,4554.7
+WD35N,Charades-STA,open/close,30.322,a person opens a cabinet.,3.9,9.7,6.0,13.0,True,True,,0.4066,,2.7,32,2.9082,4560.8
+LSFJG,Charades-STA,hold/pick/put,24.6667,a person puts on a pair of shoes.,1.8,9.4,0.0,10.0,True,True,,0.76,,1.2,26,2.8562,4482.5
+RVVDR,Charades-STA,open/close,29.8965,a person opens a bag.,0.0,11.6,0.0,13.0,True,True,,0.8923,,0.7,30,2.8567,4540.0
+IQA16,Charades-STA,hold/pick/put,31.3463,person putting them on a table.,0.8,13.6,0.0,11.0,True,True,,0.75,,1.7,32,2.8508,4566.4
+PRTAJ,Charades-STA,clean/dress,42.0089,person gets dressed.,18.8,33.1,14.0,27.0,True,True,,0.4293,,5.45,32,2.9265,4558.9
+5VUT9,Charades-STA,hold/pick/put,26.0333,person put the broom aside.,5.0,10.0,6.0,11.0,True,True,,0.6667,,1.0,28,2.8083,4509.6
+9RRED,Charades-STA,hold/pick/put,30.6973,the person takes off a pair of shoes.,18.3,25.3,17.8,24.0,True,True,,0.76,,0.9,32,2.9595,4566.7
+HHNTA,Charades-STA,hold/pick/put,33.8091,the person takes off their hoodie/sweater.,0.0,14.5,15.0,29.0,True,True,,0.0,,14.75,32,2.9788,4566.8
+IGZZG,Charades-STA,sit/stand/lie,18.4673,the person is sitting on the floor watching television.,5.4,11.6,0.0,12.0,True,True,,0.5167,,2.9,20,2.7769,4397.4
+URAIM,Charades-STA,hold/pick/put,31.1667,the person takes a picture from a coffee table.,13.7,20.4,11.5,17.5,True,True,,0.427,,2.55,32,2.9756,4566.8
+0TDOP,Charades-STA,walk/run/enter,30.5905,a person holding a brown cardboard box enters a kitchen.,0.0,6.7,0.0,5.0,True,True,,0.7463,,0.85,32,2.7502,4562.1
+7ZL8E,Charades-STA,hold/pick/put,31.2979,person they hold each shoe.,0.0,12.6,1.0,12.0,True,True,,0.873,,0.8,32,2.861,4566.2
+KWZSA,Charades-STA,other,30.1667,person begins tidying the table.,15.1,26.5,14.0,25.0,True,True,,0.792,,1.3,32,2.9346,4522.1
+GY8P2,Charades-STA,hold/pick/put,17.04,the sneezing person picks up a broom as well.,9.5,14.9,6.0,12.0,True,True,,0.2809,,3.2,18,2.7276,4363.0
+QJM3B,Charades-STA,open/close,29.8667,person closes the book.,10.1,14.4,12.0,18.0,True,True,,0.3038,,2.75,30,2.9622,4539.9
+GIIF8,Charades-STA,hold/pick/put,16.2,a person puts a bag on a shelf.,1.2,8.0,0.0,10.0,True,True,,0.68,,1.6,18,2.7414,4369.5
+3WMV4,Charades-STA,eat/drink/cook,17.4258,a person is eating.,3.1,9.1,0.0,10.0,True,True,,0.6,,2.0,18,2.7538,4368.9
+W8CWW,Charades-STA,open/close,30.5456,person opens turns doorknob.,16.8,30.4,0.0,5.0,True,True,,0.0,,21.1,32,2.7676,4560.0
+O0349,Charades-STA,open/close,31.0827,person so they must open the pantry door.,8.3,13.5,8.7,14.5,True,True,,0.7742,,0.7,32,2.8649,4566.7
+SW5TC,Charades-STA,phone/book/screen,29.0636,person laughs at a tv.,13.1,18.9,11.0,17.0,True,True,,0.4937,,2.0,30,2.9527,4540.0
+M9NAG,Charades-STA,other,33.4667,person stretching arms as if awakening.,14.4,24.3,15.8,23.0,True,True,,0.7273,,1.35,32,2.9329,4566.6
+FKK5R,Charades-STA,sit/stand/lie,26.4391,the person is sitting in a chair.,0.0,8.2,0.0,11.0,True,True,,0.7455,,1.4,28,2.7951,4508.7
+L0HDB,Charades-STA,open/close,30.3324,person opening a cabinet.,2.6,7.8,2.0,8.0,True,True,,0.8667,,0.4,32,2.7471,4566.0
+TJJKK,Charades-STA,sit/stand/lie,9.3333,the person eats something from off the bed.,4.6,9.3,2.0,8.0,True,True,,0.4658,,1.95,10,2.5332,4256.6
+W0XPU,Charades-STA,hold/pick/put,31.18,person puts on shoes.,0.3,6.5,1.0,10.0,True,True,,0.567,,2.1,32,2.8339,4566.0
+JR6VG,Charades-STA,open/close,22.4,person as the door opens.,8.0,15.1,10.0,16.0,True,True,,0.6375,,1.45,24,2.8852,4454.9
+GG3K5,Charades-STA,phone/book/screen,32.0261,the person start watching television.,19.5,31.0,18.5,26.0,True,True,,0.52,,3.0,32,2.9275,4558.3
+RX7TC,Charades-STA,hold/pick/put,30.2262,person takes several bites of an unknown food item.,0.0,6.4,0.0,10.0,True,True,,0.64,,1.8,32,2.8437,4566.8
+IONV9,Charades-STA,eat/drink/cook,38.2759,a laughing person is drinking soda in their basement.,4.1,9.3,0.0,14.0,True,True,,0.3714,,4.4,32,2.8337,4567.0
+C46TD,Charades-STA,eat/drink/cook,31.7,the person washes their hands at the kitchen sink.,0.0,12.1,0.0,12.0,True,True,,0.9917,,0.05,32,2.8472,4567.0
+ZIP18,Charades-STA,light/door/window,34.0333,a person turns on a light.,0.0,4.0,0.0,5.0,True,True,,0.8,,0.5,32,2.7604,4527.2
+QE4YE,Charades-STA,open/close,42.8,a person is opening a bag.,0.0,3.5,0.0,10.0,True,True,,0.35,,3.25,32,2.8943,4566.3
+BDY1V,Charades-STA,clean/dress,30.6839,one person undresses in front of a wardrobe.,3.7,19.0,0.0,15.0,True,True,,0.5947,,3.85,32,2.872,4556.3
+SLHDI,Charades-STA,clean/dress,38.6262,person sneezing on a towel.,26.4,31.9,1.0,11.0,True,True,,0.0,,23.15,32,2.8693,4566.4
+BI6Y4,Charades-STA,sit/stand/lie,34.4989,person sits down at the table.,25.3,33.1,22.0,28.0,True,True,,0.2432,,4.2,32,2.9652,4566.2
+1FIGA,Charades-STA,open/close,35.7858,person takes it to a cabinet they open the cabinet.,11.8,21.2,7.8,16.0,True,True,,0.3134,,4.6,32,2.8583,4556.4
+K7NRW,Charades-STA,light/door/window,30.7333,another person tries to fix a loose doorknob.,13.2,23.7,12.0,23.0,True,True,,0.8376,,0.95,32,2.9422,4525.8
+DO48Z,Charades-STA,other,31.2312,a person is smiling.,0.8,9.0,15.0,22.0,True,True,,0.0,,13.6,32,2.9769,4566.0
+TH3M0,Charades-STA,sit/stand/lie,31.7667,person sits down in chair.,18.8,25.8,17.8,25.8,True,True,,0.875,,0.5,32,2.9397,4566.1
+TKAUR,Charades-STA,hold/pick/put,41.6531,person takes a cup of coffee off of the counter.,3.2,8.9,15.0,23.0,True,True,,0.0,,12.95,32,2.9627,4556.6
+W7EDM,Charades-STA,hold/pick/put,20.5504,person takes off their shoes.,0.8,9.1,1.0,11.0,True,True,,0.7941,,1.05,22,2.7703,4416.9
+3LN8C,Charades-STA,hold/pick/put,35.152,person take off shoes.,23.0,31.9,23.0,34.0,True,True,,0.8091,,1.05,32,2.966,4570.2
+J59UP,Charades-STA,sit/stand/lie,30.8706,a person sits in a chair.,0.0,5.6,0.0,5.0,True,True,,0.8929,,0.3,32,2.7477,4569.9
+7V4NJ,Charades-STA,hold/pick/put,30.7431,person throw the book at a door.,17.1,22.3,16.7,23.0,True,True,,0.8254,,0.55,32,2.9471,4570.0
+IWTWJ,Charades-STA,hold/pick/put,19.6,a person is throwing a blanket onto the sofa.,4.3,9.5,4.0,10.0,True,True,,0.8667,,0.4,20,2.7426,4396.5
+FTYFA,Charades-STA,light/door/window,30.4,person turns on the light.,4.1,8.8,3.0,10.0,True,True,,0.6714,,1.15,32,2.8356,4524.4
+OZ02A,Charades-STA,light/door/window,40.8074,the person turned on the light in the dining room.,2.9,11.8,1.0,13.0,True,True,,0.7417,,1.55,32,2.8439,4571.4
+9EEGQ,Charades-STA,light/door/window,31.0333,another person fixes the door.,7.6,14.3,23.0,30.0,True,True,,0.0,,15.55,32,2.9181,4524.4
+2AG8W,Charades-STA,open/close,11.0255,person throwing their clothes into the closet.,4.0,8.7,0.0,5.0,True,True,,0.1149,,3.85,12,2.5469,4288.4
+8HW76,Charades-STA,other,32.5333,a person is laughing.,4.7,12.3,12.0,20.0,True,True,,0.0196,,7.5,32,3.0024,4569.7
+1F706,Charades-STA,open/close,30.08,person opens a pantry door.,0.0,5.5,0.0,5.0,True,True,,0.9091,,0.25,32,2.7726,4566.4
+NACLT,Charades-STA,hold/pick/put,20.4667,person puts the shoes under the table.,6.4,12.2,7.0,13.0,True,True,,0.7879,,0.7,22,2.7748,4424.4
+J5DOP,Charades-STA,hold/pick/put,30.3263,person putting on shoes.,0.0,11.3,0.0,10.0,True,True,,0.885,,0.65,32,2.8596,4566.0
+13XM4,Charades-STA,other,28.3,person start laughing.,18.0,22.2,14.0,25.0,True,True,,0.3818,,3.4,30,2.9423,4499.7
+X4BQG,Charades-STA,open/close,32.7661,the person opens a cabinet.,5.7,14.8,3.0,10.0,True,True,,0.3644,,3.75,32,2.8335,4566.2
+5EEXF,Charades-STA,open/close,33.5,the person opens a closet door.,1.0,7.0,15.0,22.0,True,True,,0.0,,14.5,32,2.9289,4566.4
+XRU9O,Charades-STA,eat/drink/cook,28.2,person eating a sandwich.,8.7,21.9,0.0,11.0,True,True,,0.105,,9.8,30,2.8296,4539.9
+E002I,Charades-STA,sit/stand/lie,23.7667,person lies down on the bed.,4.7,14.1,10.0,16.0,True,True,,0.3628,,3.6,24,2.8722,4455.0
+7E2AJ,Charades-STA,sit/stand/lie,16.2951,person they stand up.,0.7,5.8,6.0,12.0,True,True,,0.0,,5.75,18,2.717,4369.7
+S5KQ1,Charades-STA,hold/pick/put,30.1968,person puts down the box.,11.3,16.7,13.0,20.0,True,True,,0.4253,,2.5,32,2.953,4558.3
+9J7EW,Charades-STA,hold/pick/put,30.8119,person takes off their shoes.,18.2,25.4,10.0,17.0,True,True,,0.0,,8.3,32,2.9516,4560.8
+HQ8BB,Charades-STA,light/door/window,16.1333,person turns on the light.,2.5,9.2,6.0,12.0,True,True,,0.3368,,3.15,18,2.7209,4369.1
+OQSXX,Charades-STA,hold/pick/put,28.5285,person puts a towel on their shoulder.,8.6,15.6,10.0,16.0,True,True,,0.7568,,0.9,30,2.953,4540.3
+8O07M,Charades-STA,open/close,30.28,person opens a door.,16.2,26.7,14.8,22.0,True,True,,0.4874,,3.05,32,2.9441,4566.0
+3T785,Charades-STA,hold/pick/put,30.7,a person putting a towel on their head.,2.1,8.0,1.0,17.0,True,True,,0.3688,,5.05,32,2.8304,4522.5
+D7W4E,Charades-STA,hold/pick/put,30.7333,a person puts a cup into a cupboard.,6.5,15.7,1.0,8.0,True,True,,0.102,,6.6,32,2.7417,4522.5
+AWR2R,Charades-STA,sit/stand/lie,35.1279,a person is standing in the bedroom holding a broom.,2.7,11.7,0.0,10.0,True,True,,0.6239,,2.2,32,2.8584,4567.2
+EF7Q9,Charades-STA,clean/dress,28.4651,person begins washing their hands.,6.8,13.4,10.0,22.0,True,True,,0.2237,,5.9,30,2.9719,4540.0
+HS14N,Charades-STA,open/close,31.0977,person opens the cabinet.,4.5,16.6,3.0,11.0,True,True,,0.4779,,3.55,32,2.8346,4566.0
+DV6CH,Charades-STA,open/close,31.8667,this person opened up their closet.,0.0,6.2,0.0,7.0,True,True,,0.8857,,0.4,32,2.7199,4566.4
+QQGU3,Charades-STA,hold/pick/put,18.0667,person holds a box.,7.7,15.0,10.0,17.0,True,True,,0.5376,,2.15,20,2.8576,4398.3
+FFYL6,Charades-STA,open/close,13.7615,person takes a box out of the same closet.,5.2,10.9,5.0,11.0,True,True,,0.95,,0.15,14,2.683,4314.8
+F3M1Q,Charades-STA,hold/pick/put,16.1074,a person takes off their shoes.,0.0,3.5,0.0,5.0,True,True,,0.7,,0.75,18,2.6571,4370.7
+VNQTH,Charades-STA,hold/pick/put,10.4976,person takes out their cell phone.,6.0,10.3,0.0,5.0,True,True,,0.0,,5.65,12,2.5528,4286.5
+P6JGZ,Charades-STA,open/close,11.5,person closed the cabinets.,6.1,11.3,5.5,11.5,True,True,,0.8667,,0.4,12,2.6452,4286.4
+KTDG0,Charades-STA,open/close,14.0358,person is closing door to closet.,5.7,11.1,5.0,11.0,True,True,,0.8689,,0.4,16,2.7111,4341.7
+SAO1A,Charades-STA,hold/pick/put,13.522,person takes a drink from a cup.,3.1,8.8,5.0,11.0,True,True,,0.481,,2.05,14,2.696,4314.5
+GHJ3Q,Charades-STA,hold/pick/put,26.2596,this person puts the pillow down.,5.2,10.4,5.5,11.0,True,True,,0.8448,,0.45,28,2.8098,4509.1
+BQZ52,Charades-STA,open/close,40.9814,a person opens the closet.,0.0,5.9,0.0,6.0,True,True,,0.9833,,0.05,32,2.7504,4568.8
+R971Z,Charades-STA,sit/stand/lie,35.9546,person they stand up.,14.0,23.4,10.0,17.0,True,True,,0.2239,,5.2,32,2.9492,4568.5
+JT537,Charades-STA,hold/pick/put,26.5667,person put down broom.,16.9,23.1,10.0,15.0,True,True,,0.0,,7.5,28,2.9509,4509.9
+E89S9,Charades-STA,sit/stand/lie,20.6619,a person is sitting on a chair.,0.0,8.9,0.0,10.0,True,True,,0.89,,0.55,22,2.7804,4428.9
+T56KO,Charades-STA,clean/dress,33.0831,the person begins undressing.,21.2,28.1,19.0,28.0,True,True,,0.7473,,1.15,32,3.1196,4565.2
+TR652,Charades-STA,hold/pick/put,29.6,the person takes a pillow from the shelf.,8.7,15.6,7.8,14.0,True,True,,0.6795,,1.25,30,2.9397,4496.9
+FK143,Charades-STA,hold/pick/put,36.6252,person they take the medicine.,31.2,36.6252,19.0,33.0,True,True,,0.1021,,7.9126,32,3.0206,4554.9
+YMJ6E,Charades-STA,open/close,25.9667,a person opens the door.,1.4,9.4,0.0,7.0,True,True,,0.5957,,1.9,26,2.6892,4481.0
+D0Y4L,Charades-STA,open/close,30.0667,person closes the door.,0.0,5.9,0.0,7.0,True,True,,0.8429,,0.55,32,2.7269,4527.1
+W019T,Charades-STA,eat/drink/cook,30.9976,person start cooking.,14.1,26.8,0.0,5.0,True,True,,0.0,,17.95,32,2.7324,4527.0
+136V6,Charades-STA,open/close,34.0667,person closed the door behind them.,1.1,8.3,0.0,12.0,True,True,,0.6,,2.4,32,2.8534,4527.2
+0Z1PC,Charades-STA,hold/pick/put,38.8667,person puts a pillow.,18.0,25.1,17.0,25.0,True,True,,0.8642,,0.55,32,2.9849,4527.1
+02DPI,Charades-STA,phone/book/screen,41.3064,the person is also watching television.,0.0,15.2,0.0,10.0,True,True,,0.6579,,2.6,32,2.8898,4566.7
+9ZE0J,Charades-STA,hold/pick/put,32.1,person putting a towel or cloth around their neck.,12.5,19.0,10.0,17.0,True,True,,0.5,,2.25,32,2.9729,4522.6
+1440M,Charades-STA,open/close,28.3896,person opening a closet door.,17.5,27.0,17.8,25.0,True,True,,0.7579,,1.15,30,2.9263,4527.5
+AZPOX,Charades-STA,hold/pick/put,32.6993,a person is holding a towel.,0.0,6.6,0.0,10.0,True,True,,0.66,,1.7,32,2.8467,4559.6
+OHOFG,Charades-STA,eat/drink/cook,35.1415,person eat a snack.,22.3,33.0,10.0,16.0,True,True,,0.0,,14.65,32,2.9672,4566.0
+N6FZ7,Charades-STA,hold/pick/put,18.2069,person throws the blanket on the ground.,8.2,12.8,7.0,13.0,True,True,,0.7667,,0.7,20,2.7476,4398.8
+9YOI8,Charades-STA,open/close,30.8982,person opens the window.,4.8,11.9,3.0,13.0,True,True,,0.71,,1.45,32,2.8666,4566.0
+OB660,Charades-STA,walk/run/enter,14.4667,person runs to the window.,0.0,5.6,8.0,14.47,True,True,,0.0,,8.435,16,2.8151,4344.2
+W0YVE,Charades-STA,walk/run/enter,19.2333,a person runs into the entryway.,4.4,10.0,4.0,11.0,True,True,,0.8,,0.7,20,2.7684,4398.8
+KFLI0,Charades-STA,light/door/window,18.8078,person turns the light off.,5.0,9.0,5.0,11.0,True,True,,0.6667,,1.0,20,2.7477,4398.5
+MYBRN,Charades-STA,open/close,22.293,person closes some cupboard doors.,11.8,21.0,14.0,22.29,True,True,,0.6673,,1.745,24,3.0266,4453.5
+BQOLV,Charades-STA,open/close,36.474,a person undresses in their closet.,0.0,11.7,0.0,11.8,True,True,,0.9915,,0.05,32,2.8777,4568.0
+4CAB5,Charades-STA,light/door/window,30.5689,person they turn on a light.,6.7,13.0,7.0,13.0,True,True,,0.9524,,0.15,32,2.8839,4556.4
+4RKKP,Charades-STA,hold/pick/put,30.6488,the person puts it back into the box.,25.4,30.6488,13.0,20.0,True,True,,0.0,,11.5244,32,2.948,4556.6
+9MNZ5,Charades-STA,eat/drink/cook,52.5714,person eats crackers.,26.9,41.2,33.0,42.0,True,True,,0.543,,3.45,32,2.9528,4556.3
+JMPKP,Charades-STA,open/close,35.6356,person closes the door.,6.9,14.5,4.0,12.0,True,True,,0.4857,,2.7,32,2.8441,4566.7
+QACLT,Charades-STA,hold/pick/put,26.2,person takes a cellphone from their pocket.,8.9,18.1,14.0,20.0,True,True,,0.3694,,3.5,28,2.943,4472.9
+1QP1S,Charades-STA,other,33.6742,another person awakens.,14.8,21.2,17.8,24.5,True,True,,0.3505,,3.15,32,2.952,4566.7
+7O6FK,Charades-STA,hold/pick/put,19.04,person takes a picture frame off a wall.,9.3,14.5,7.5,14.5,True,True,,0.7429,,0.9,20,2.7429,4397.3
+JIUH7,Charades-STA,hold/pick/put,27.9,person they put the bottle in the trash.,15.2,21.8,13.0,21.0,True,True,,0.6591,,1.5,28,2.9548,4503.3
+YT2C3,Charades-STA,hold/pick/put,30.4559,person holding their phone.,6.7,17.4,7.0,16.0,True,True,,0.8411,,0.85,32,2.8667,4566.3
+VWFJA,Charades-STA,open/close,25.8381,person opens the refrigerator.,1.2,7.2,1.5,7.0,True,True,,0.9167,,0.25,26,2.6902,4472.2
+FJYWX,Charades-STA,hold/pick/put,37.8667,person they take off some of their clothes.,24.3,33.6,22.0,37.87,True,True,,0.586,,3.285,32,3.0839,4566.8
+0LHWF,Charades-STA,sit/stand/lie,30.1635,a person sits in a chair.,0.0,4.1,0.0,17.0,True,True,,0.2412,,6.45,32,2.8497,4566.4
+EURF2,Charades-STA,sit/stand/lie,33.821,person sitting on bed.,22.5,29.4,22.0,33.82,True,True,,0.5838,,2.46,32,3.0571,4566.0
+OTUV7,Charades-STA,sit/stand/lie,16.9074,person stand up.,9.4,14.4,8.7,15.0,True,True,,0.7937,,0.65,18,2.7211,4369.5
+Y80PJ,Charades-STA,open/close,30.5093,a person is opening the refrigerator.,0.0,5.7,0.0,5.0,True,True,,0.8772,,0.35,32,2.7525,4566.4
+OY3LS,Charades-STA,sit/stand/lie,45.0,the person sits on a couch.,34.9,41.4,32.0,44.0,True,True,,0.5417,,2.75,32,3.063,4558.5
+GAOV2,Charades-STA,hold/pick/put,23.9154,person putting a laptop in a bag in a kitchen.,12.0,21.5,8.0,14.0,True,True,,0.1481,,5.75,24,2.7873,4451.6
+CLB72,Charades-STA,open/close,36.2028,a person turns on the light in a closet.,0.0,3.6,0.0,5.0,True,True,,0.72,,0.7,32,2.7469,4566.8
+B4TWR,Charades-STA,hold/pick/put,30.9,another person is putting clothes in a hall wardrobe.,9.6,16.3,10.0,16.0,True,True,,0.8955,,0.35,32,2.9533,4527.5
+QMHK8,Charades-STA,hold/pick/put,58.8392,person takes the bag off the doorknob.,39.5,46.4,10.0,17.0,True,True,,0.0,,29.45,32,2.9713,4566.4
+UR55B,Charades-STA,hold/pick/put,33.8219,person holding a bag of groceries.,18.8,33.8,17.7,24.1,True,True,,0.3292,,5.4,32,2.9651,4566.2
+4K0BP,Charades-STA,eat/drink/cook,30.7641,this person drinks from a cup.,8.6,17.7,14.0,25.0,True,True,,0.2256,,6.35,32,2.959,4566.2
+AB2V6,Charades-STA,open/close,30.2636,person opened the laptop computer.,20.0,25.2,19.0,27.0,True,True,,0.65,,1.4,32,2.9596,4566.1
+PGPSJ,Charades-STA,hold/pick/put,29.744,person puts down the box.,21.3,27.4,21.0,27.0,True,True,,0.8906,,0.35,30,2.9201,4529.8
+R1KMF,Charades-STA,hold/pick/put,28.2,person puts it into a bag.,11.1,23.3,12.8,21.0,True,True,,0.6721,,2.0,30,2.9291,4538.5
+21O5C,Charades-STA,walk/run/enter,30.498,person runs out of room.,3.0,9.0,0.0,10.0,True,True,,0.6,,2.0,32,2.8515,4566.1
+8TSU4,Charades-STA,eat/drink/cook,12.6333,person eating some food.,0.0,5.5,0.0,5.0,True,True,,0.9091,,0.25,14,2.5871,4314.0
+41T8C,Charades-STA,other,21.2667,a person is sneezing.,5.1,11.7,0.0,13.0,True,True,,0.5077,,3.2,22,2.7806,4428.3
+3VT73,Charades-STA,hold/pick/put,33.033,the person throws a book.,8.4,13.1,8.0,14.0,True,True,,0.7833,,0.65,32,2.8613,4566.4
+448J4,Charades-STA,hold/pick/put,31.0667,person puts the plate on a table.,13.8,21.9,12.0,20.0,True,True,,0.6263,,1.85,32,2.9323,4522.3
+3QL7J,Charades-STA,eat/drink/cook,33.4407,person cooks some food on the stove.,0.0,15.6,0.0,14.0,True,True,,0.8974,,0.8,32,2.8825,4566.5
+JVOM3,Charades-STA,hold/pick/put,38.19,person holding a book shines a flashlight forward.,4.7,9.4,3.0,14.0,True,True,,0.4273,,3.15,32,2.8643,4566.8
+MZ3X9,Charades-STA,hold/pick/put,31.4738,person holding the phone.,17.7,27.7,0.0,5.0,True,True,,0.0,,20.2,32,2.7395,4566.0
+O87OF,Charades-STA,hold/pick/put,31.9561,person puts it on a table.,0.0,10.5,1.0,7.0,True,True,,0.5714,,2.25,32,2.7406,4566.4
+5TKIB,Charades-STA,open/close,28.4149,the person opens the bag.,18.2,23.7,19.0,26.0,True,True,,0.6026,,1.55,30,2.9383,4540.0
+UUPJS,Charades-STA,hold/pick/put,30.6833,a person holding a broom puts it down.,0.0,9.1,2.0,9.0,True,True,,0.7692,,1.05,32,2.7319,4566.8
+1LBUG,Charades-STA,light/door/window,31.4732,a person is sneezing by the door.,1.0,6.7,0.0,10.0,True,True,,0.57,,2.15,32,2.832,4566.8
+W292V,Charades-STA,open/close,21.2816,person opens the closet door.,12.2,19.8,13.0,20.0,True,True,,0.8718,,0.5,22,2.8637,4424.1
+W5YUE,Charades-STA,sit/stand/lie,33.0119,a person takes a blanket from a chair.,7.9,16.2,4.0,14.0,True,True,,0.5,,3.05,32,2.8514,4562.0
+RKJ0C,Charades-STA,open/close,30.9498,a person closes a door.,0.0,3.2,0.0,7.0,True,True,,0.4571,,1.9,32,2.7293,4558.9
+VU996,Charades-STA,open/close,30.2605,person opened up the door.,0.4,7.0,0.0,10.0,True,True,,0.66,,1.7,32,2.8671,4566.2
+AYZS4,Charades-STA,eat/drink/cook,49.6496,person eating a banana.,4.2,17.9,1.0,18.0,True,True,,0.8059,,1.65,32,2.8561,4566.4
+ST7MR,Charades-STA,open/close,48.4484,person closes the door.,0.0,8.1,28.0,35.0,True,True,,0.0,,27.45,32,2.9697,4566.4
+RBQ9Y,Charades-STA,clean/dress,58.3877,a man begins to undress.,0.0,13.1,0.0,12.0,True,True,,0.916,,0.55,32,2.8642,4566.7
+ABPGE,Charades-STA,eat/drink/cook,30.4275,person they begin drinking a glass of water.,4.2,17.2,12.0,20.0,True,True,,0.3291,,5.3,32,2.9375,4560.1
+21F9H,Charades-STA,eat/drink/cook,30.3091,a person is drinking a cup of coffee.,0.0,4.4,0.0,10.0,True,True,,0.44,,2.8,32,2.8288,4566.7
+S06H3,Charades-STA,hold/pick/put,21.9667,a person puts some food on a shelf.,7.4,13.7,8.0,14.0,True,True,,0.8636,,0.45,22,2.7604,4425.3
+PCNUP,Charades-STA,hold/pick/put,23.6,the person puts the picture down.,4.3,9.7,0.0,10.0,True,True,,0.54,,2.3,24,2.787,4455.0
+ZC017,Charades-STA,hold/pick/put,30.8542,person takes a bottle of medicine out of a box.,13.7,21.3,22.0,30.85,True,True,,0.0,,8.925,32,3.0546,4562.1
+HUWAZ,Charades-STA,eat/drink/cook,72.1061,the person is drinking something from a cup.,2.0,10.3,0.0,10.0,True,True,,0.7767,,1.15,32,2.8437,4567.2
+31YNM,Charades-STA,eat/drink/cook,30.4,person drinks from a cup.,11.7,24.4,13.0,28.0,True,True,,0.6994,,2.45,32,2.9816,4566.2
+LR9KL,Charades-STA,walk/run/enter,30.46,a person runs laughing through the hall with a pillow.,12.2,20.1,10.0,19.0,True,True,,0.6733,,1.65,32,3.0753,4567.0
+UQJ5W,Charades-STA,open/close,27.031,person takes a cell phone photo through the open window.,5.6,13.2,17.0,27.03,True,True,,0.0,,12.615,28,3.1112,4501.5
+AHBE8,Charades-STA,hold/pick/put,28.4997,next the person puts the box aside.,21.8,26.8,21.5,27.0,True,True,,0.9091,,0.25,30,2.938,4540.3
+PIJRH,Charades-STA,hold/pick/put,30.5833,person they take a pillow out of the bag.,6.9,12.7,6.0,13.0,True,True,,0.8286,,0.6,32,2.8448,4566.8
+07QNG,Charades-STA,eat/drink/cook,55.0967,person pour a cup of juice.,29.4,36.7,30.0,43.0,True,True,,0.4926,,3.45,32,2.9473,4566.7
+28BVI,Charades-STA,sit/stand/lie,43.2018,a person standing in a kitchen takes off a sweatshirt.,19.0,34.2,0.0,12.0,True,True,,0.0,,20.6,32,2.8367,4560.3
+DUZDL,Charades-STA,open/close,39.7063,person opens closet door.,6.5,12.9,7.0,14.0,True,True,,0.7867,,0.8,32,2.8397,4566.2
+J662Y,Charades-STA,eat/drink/cook,31.8667,person eats from a bowl.,0.0,9.7,0.0,10.0,True,True,,0.97,,0.15,32,2.8529,4566.4
+F66WG,Charades-STA,eat/drink/cook,35.7318,a person eats.,18.7,30.3,17.0,30.0,True,True,,0.8496,,1.0,32,2.9721,4565.9
+V26U3,Charades-STA,hold/pick/put,30.0,person throws a pillow at a refrigerator.,5.1,10.6,5.0,12.0,True,True,,0.7857,,0.75,32,2.8445,4522.8
+WISO0,Charades-STA,other,35.6189,as the person was sneezing.,1.9,8.6,0.0,10.0,True,True,,0.67,,1.65,32,2.8695,4566.5
+8N4O9,Charades-STA,hold/pick/put,22.4667,person takes some towels out.,11.3,17.7,12.0,18.0,True,True,,0.8507,,0.5,24,2.8944,4421.4
+77JGY,Charades-STA,sit/stand/lie,31.2,person they stand up.,19.1,24.6,18.8,25.0,True,True,,0.8871,,0.35,32,2.9622,4522.3
+MZZ8Q,Charades-STA,hold/pick/put,30.323,a person puts something on a shelf.,0.0,5.0,0.0,10.0,True,True,,0.5,,2.5,32,2.9436,4566.5
+GKBSR,Charades-STA,open/close,33.5667,person opens the door.,0.0,2.7,2.0,11.0,True,True,,0.0636,,5.15,32,2.9154,4558.2
+TBEV0,Charades-STA,clean/dress,30.2969,a person is undressing.,0.0,9.6,0.0,17.0,True,True,,0.5647,,3.7,32,2.8618,4566.2
+SE2K2,Charades-STA,open/close,32.9667,a person opens the door to the kitchen.,0.6,7.1,0.0,7.5,True,True,,0.8667,,0.5,32,2.7951,4566.7
+SRTX6,Charades-STA,hold/pick/put,29.7297,person takes the food to the kitchen.,13.6,26.4,22.0,28.0,True,True,,0.3056,,5.0,30,2.9849,4537.8
+8LLI3,Charades-STA,light/door/window,19.972,person closing the door behind them.,11.7,16.8,12.0,18.0,True,True,,0.7619,,0.75,20,2.8547,4397.0
+TCJWE,Charades-STA,eat/drink/cook,30.7,person another cooks on the kitchen counter.,0.0,14.9,0.0,10.0,True,True,,0.6711,,2.45,32,2.8553,4522.3
+CUQYX,Charades-STA,hold/pick/put,30.5972,person take off their shoes.,4.7,17.8,7.0,17.0,True,True,,0.7634,,1.55,32,2.8611,4566.7
+J2XFQ,Charades-STA,open/close,28.662,person open the refrigerator.,16.0,21.5,14.8,21.0,True,True,,0.7463,,0.85,30,2.9545,4539.9
+1BGZ0,Charades-STA,hold/pick/put,21.5986,a person is holding a bag.,0.0,9.2,0.0,10.0,True,True,,0.92,,0.4,22,2.7261,4420.5
+NF45F,Charades-STA,clean/dress,34.4862,person starts undressing.,8.7,25.6,7.0,22.0,True,True,,0.7151,,2.65,32,2.8844,4566.5
+TCOXG,Charades-STA,hold/pick/put,30.2302,person takes a sip of water from a glass.,9.0,15.2,12.0,18.0,True,True,,0.3556,,2.9,32,2.9808,4568.2
+0O6RK,Charades-STA,hold/pick/put,30.2249,a person puts a light inside of a refrigerator.,12.5,17.6,1.0,10.0,True,True,,0.0,,9.55,32,2.8689,4568.2
+JQRMQ,Charades-STA,light/door/window,27.2939,person turns on the light.,5.8,19.2,3.0,9.0,True,True,,0.1975,,6.5,28,2.7158,4509.5
+HVFXT,Charades-STA,open/close,32.8662,person closes the door.,26.8,32.8,17.0,23.0,True,True,,0.0,,9.8,32,2.9516,4566.3
+4BEZX,Charades-STA,open/close,43.3529,the person closes the door.,15.8,24.3,17.8,24.0,True,True,,0.7294,,1.15,32,2.932,4559.6
+SM41Q,Charades-STA,sit/stand/lie,19.0482,a person is sitting at a table reading something.,0.0,6.4,0.0,6.0,True,True,,0.9375,,0.2,20,2.6317,4398.1
+00T1E,Charades-STA,open/close,19.1083,person close the laptop.,0.7,6.3,0.0,6.0,True,True,,0.8413,,0.5,20,2.6255,4397.4
+UKSCV,Charades-STA,clean/dress,34.2,a person is getting dressed.,0.0,11.4,0.0,12.0,True,True,,0.95,,0.3,32,2.8223,4522.0
+ME4YL,Charades-STA,other,23.8285,"tidying up,the person moves blanket.",2.7,11.2,4.0,11.0,True,True,,0.8235,,0.75,24,2.7551,4456.3
+JZ45I,Charades-STA,other,34.0704,person begin laughing.,6.9,16.5,18.7,29.0,True,True,,0.0,,12.15,32,2.946,4559.4
+GH19N,Charades-STA,hold/pick/put,27.7611,person puts homework on table.,13.6,18.2,11.0,17.0,True,True,,0.4722,,1.9,28,2.897,4501.6
+XJE7I,Charades-STA,open/close,28.7416,a person opens the bathroom door using the doorknob.,2.9,9.6,0.0,7.0,True,True,,0.4271,,2.75,30,2.7182,4541.7
+CPM4M,Charades-STA,open/close,29.3617,a person opens the refrigerator.,0.0,4.8,0.0,6.0,True,True,,0.8,,0.6,30,2.7545,4540.8
+NTXXB,Charades-STA,hold/pick/put,35.5689,person takes a picture.,16.9,26.9,20.0,35.57,True,True,,0.3696,,5.885,32,3.067,4566.3
+BEJVY,Charades-STA,eat/drink/cook,15.0667,a person is eating food in the man cave.,2.4,8.1,0.0,10.0,True,True,,0.57,,2.15,16,2.7044,4344.3
+1GII3,Charades-STA,eat/drink/cook,28.7,person eating a bag of chips.,18.7,25.0,14.0,29.0,True,False,out_of_bounds,0.0,,,30,2.9389,4500.5
+17P5V,Charades-STA,open/close,30.6364,person closes the laptop.,6.7,16.4,10.0,16.0,True,True,,0.6186,,1.85,32,2.942,4566.0
+W1CG2,Charades-STA,eat/drink/cook,30.5722,the person is eating food.,5.0,16.8,1.0,19.0,True,True,,0.6556,,3.1,32,2.8403,4558.3
+NAZ52,Charades-STA,hold/pick/put,34.2235,person puts the box onto a shelf.,5.4,15.7,25.0,33.0,True,True,,0.0,,18.45,32,2.9584,4566.5
+FQOGZ,Charades-STA,hold/pick/put,32.5742,person takes something with a glass of water.,23.6,29.5,14.0,20.0,True,True,,0.0,,9.55,32,2.9302,4566.7
+VF49P,Charades-STA,hold/pick/put,31.8667,a person is throwing a pillow towards the window.,2.8,10.1,2.0,10.0,True,True,,0.8889,,0.45,32,2.8223,4523.1
+1W6ZK,Charades-STA,open/close,32.9333,person they open the door.,0.0,5.5,0.0,7.0,True,True,,0.7857,,0.75,32,2.7296,4558.3
+9M48H,Charades-STA,hold/pick/put,31.3112,person puts a phone down on the counter.,0.0,8.7,0.0,5.0,True,True,,0.5747,,1.85,32,2.7499,4566.7
+IBWAW,Charades-STA,hold/pick/put,30.6667,"person drank from the glass,put the glass down.",17.5,23.3,13.0,21.0,True,True,,0.3398,,3.4,32,2.9211,4527.6
+610PZ,Charades-STA,sit/stand/lie,31.9653,person standing in the hall drinking out of a cup.,0.2,7.9,0.0,13.0,True,True,,0.5923,,2.65,32,2.8796,4566.2
+F75LG,Charades-STA,eat/drink/cook,32.1333,person they start drinking from a glass of water.,17.1,26.3,17.5,26.0,True,True,,0.9239,,0.35,32,2.9316,4525.7
+0PVKV,Charades-STA,hold/pick/put,32.5,person takes a sandwich of the dresser.,20.1,25.1,1.0,11.0,True,True,,0.0,,16.6,32,2.8696,4525.5
+TU9K1,Charades-STA,open/close,41.2522,person close the closet door.,34.1,40.8,33.0,39.0,True,True,,0.6282,,1.45,32,2.9621,4555.8
+G2QBV,Charades-STA,hold/pick/put,30.2383,person throws the broom in a corner.,11.3,19.9,10.0,17.0,True,True,,0.5758,,2.1,32,2.9668,4566.4
+V6H2O,Charades-STA,eat/drink/cook,36.8702,person drinks from a glass.,8.1,14.5,7.0,15.0,True,True,,0.8,,0.8,32,2.8447,4566.2
+48XER,Charades-STA,open/close,31.7333,the person closes the cabinet.,9.8,15.7,10.0,16.0,True,True,,0.9194,,0.25,32,2.97,4566.1
+73ZXZ,Charades-STA,open/close,17.017,person closes the door.,8.1,13.0,6.0,12.0,True,True,,0.5571,,1.55,18,2.7383,4369.2
+COFJV,Charades-STA,eat/drink/cook,22.1888,person starts eating a sandwich that was inside.,8.7,17.5,10.0,17.0,True,True,,0.7955,,0.9,24,2.9107,4453.9
+ZSAQG,Charades-STA,walk/run/enter,30.8,another person is running with shoes.,4.0,12.5,5.0,11.0,True,True,,0.7059,,1.25,32,2.8923,4527.2
+0LDN3,Charades-STA,open/close,16.7648,person close the refrigerator.,10.0,15.0,7.0,14.0,True,True,,0.5,,2.0,18,2.7961,4369.2
+TFWNO,Charades-STA,eat/drink/cook,29.8165,person they start eating some food.,11.7,22.6,12.0,23.0,True,True,,0.9381,,0.35,30,2.9509,4529.9
+ON2Z4,Charades-STA,open/close,26.9667,a person opens the door to the closet.,1.0,8.3,0.0,10.0,True,True,,0.73,,1.35,28,2.8025,4473.8
+4TX4N,Charades-STA,sit/stand/lie,32.76,a person is sitting in a chair eating a sandwich.,0.0,6.8,0.0,17.5,True,True,,0.3886,,5.35,32,2.8216,4525.8
+NHH8N,Charades-STA,sit/stand/lie,32.8,person sits on a bed.,4.7,13.8,6.0,13.0,True,True,,0.7692,,1.05,32,2.8722,4554.7
+ZPRJH,Charades-STA,phone/book/screen,30.942,person looking at various books on a shelf.,8.5,17.0,10.0,19.0,True,True,,0.6667,,1.75,32,2.9167,4525.6
+44PFW,Charades-STA,open/close,24.735,a person is opening the doorknob.,17.6,24.2,15.5,22.0,True,True,,0.5057,,2.15,26,2.9241,4481.4
+Z0DO7,Charades-STA,hold/pick/put,29.6667,person puts the cup down.,20.1,24.7,20.0,26.0,True,True,,0.7667,,0.7,30,2.9388,4496.8
+U5T4M,Charades-STA,open/close,19.6333,a person opened a refrigerator.,0.0,3.1,0.0,10.0,True,True,,0.31,,3.45,20,2.7442,4399.5
+1B9DK,Charades-STA,walk/run/enter,32.3761,a second person runs in sees themselves in the mirror.,1.3,7.7,1.0,12.0,True,True,,0.5818,,2.3,32,2.9783,4568.2
+0F7LW,Charades-STA,open/close,30.6306,a person runs into the closet.,0.0,4.6,0.0,6.0,True,True,,0.7667,,0.7,32,2.7885,4559.6
+E8JEJ,Charades-STA,open/close,22.1333,person closes a door.,4.5,9.3,0.0,5.0,True,True,,0.0538,,4.4,24,2.7065,4456.2
+6FJBD,Charades-STA,hold/pick/put,30.3067,person looking at a laptop computer.,9.4,15.6,0.0,13.0,True,True,,0.2308,,6.0,32,2.9191,4566.4
+72M7T,Charades-STA,walk/run/enter,17.3056,person runs in.,4.0,9.0,3.0,10.0,True,True,,0.7143,,1.0,18,2.8165,4362.2
+KQDX6,Charades-STA,walk/run/enter,24.5163,person another walks by drinking something out of a cup.,4.0,10.1,4.0,11.0,True,True,,0.8714,,0.45,26,2.8876,4481.6
+LG7WK,Charades-STA,other,16.8667,person laying back down on the floor for a moment.,0.0,3.5,4.0,11.0,True,True,,0.0,,5.75,18,2.7788,4370.4
+LLE9B,Charades-STA,hold/pick/put,25.7828,person puts it on a shelf.,19.7,25.7828,17.0,25.78,True,True,,0.6923,,1.3514,26,3.2324,4480.9
+OQ54Y,Charades-STA,sit/stand/lie,33.8,person sit down at a table.,26.6,31.1,22.0,33.8,True,True,,0.3814,,3.65,32,3.0342,4566.4
+TYWHY,Charades-STA,hold/pick/put,31.9986,person takes their laptop from inside.,5.4,13.0,7.0,15.0,True,True,,0.625,,1.8,32,2.9642,4566.4
+OGLCO,Charades-STA,phone/book/screen,31.6,a person is working on a laptop.,0.0,8.8,0.0,10.0,True,True,,0.88,,0.6,32,2.8798,4566.7
+UYZKX,Charades-STA,open/close,30.5088,this person opened up their closet.,3.9,10.2,5.0,13.0,True,True,,0.5714,,1.95,32,2.8755,4566.4
+NX8X9,Charades-STA,open/close,28.9774,person they close the book.,13.8,18.2,13.0,19.0,True,True,,0.7333,,0.8,30,2.9575,4527.7
+PSAVM,Charades-STA,hold/pick/put,29.8632,a person is throwing a blanket in the hamper.,10.1,19.2,13.0,19.0,True,True,,0.6593,,1.55,30,2.9319,4540.8
+5P284,Charades-STA,hold/pick/put,40.5144,person put phone down gets up.,19.9,25.1,21.8,37.0,True,True,,0.193,,6.9,32,2.9682,4566.5
+6CAZU,Charades-STA,sit/stand/lie,31.7865,a person is sitting in a chair putting on shoes.,0.0,4.9,0.0,10.0,True,True,,0.49,,2.55,32,2.8722,4567.0
+UETQS,Charades-STA,open/close,31.0559,person opens a laptop.,1.4,11.2,0.0,10.0,True,True,,0.7679,,1.3,32,2.8428,4558.2
+3CLVI,Charades-STA,open/close,30.2817,person opens the door.,16.3,22.3,5.0,11.0,True,True,,0.0,,11.3,32,2.8315,4566.0
+ZNQVC,Charades-STA,hold/pick/put,31.2312,the person begins to take their shoes off.,10.5,17.3,14.0,21.0,True,True,,0.3143,,3.6,32,2.9531,4566.7
+OSK3Y,Charades-STA,eat/drink/cook,31.2,sneezing another person cooking on the stove.,7.7,15.6,0.0,10.0,True,True,,0.1474,,6.65,32,2.8292,4523.2
+Z7KC1,Charades-STA,walk/run/enter,30.3333,person they run to the front door.,24.6,29.8,22.0,29.0,True,True,,0.5641,,1.7,32,2.9579,4561.9
+IV1S7,Charades-STA,hold/pick/put,16.7667,person puts the glass on the table.,8.2,13.6,9.5,15.0,True,True,,0.6029,,1.35,18,2.721,4369.4
+P5YNX,Charades-STA,sit/stand/lie,29.5977,a person is sitting in a chair.,0.0,13.1,0.0,13.0,True,True,,0.9924,,0.05,30,2.8634,4540.3
+GA7SB,Charades-STA,eat/drink/cook,30.5556,person started to eat his food.,19.1,30.5556,16.0,30.56,True,True,,0.7868,,1.5522,32,3.0702,4560.0
+72LJ3,Charades-STA,phone/book/screen,24.9837,the person laughs at their book.,7.2,13.6,7.0,19.0,True,True,,0.5333,,2.8,26,3.0491,4472.5
+2CJC9,Charades-STA,open/close,29.9826,the person opens a medicine cabinet.,8.4,15.4,7.8,13.4,True,True,,0.6579,,1.3,30,2.8368,4540.2
+R5O7F,Charades-STA,hold/pick/put,38.8928,person putting clothes in a cabinet.,17.8,24.9,10.0,18.0,True,True,,0.0134,,7.35,32,2.9293,4560.0
+VEH0A,Charades-STA,light/door/window,11.6,person starts closing door.,0.0,5.5,0.0,7.0,True,True,,0.7857,,0.75,12,2.5569,4284.3
+SPF63,Charades-STA,open/close,29.1277,the person opens the box.,14.8,21.2,13.8,20.0,True,True,,0.7027,,1.1,30,2.9075,4526.5
+Q948H,Charades-STA,hold/pick/put,33.0,person puts the book back on the shelf.,17.8,33.0,25.0,30.0,True,True,,0.3289,,5.1,32,2.9763,4566.7
+6JLD4,Charades-STA,clean/dress,30.6854,person gets dressed.,11.2,19.0,7.0,17.0,True,True,,0.4833,,3.1,32,2.8494,4566.1
+BZ5N5,Charades-STA,hold/pick/put,33.5669,the person takes two glasses from the cabinet.,2.2,16.8,14.0,22.0,True,True,,0.1414,,8.5,32,2.9683,4566.7
+WWL0K,Charades-STA,hold/pick/put,16.7047,person throws the blanket on the floor.,7.9,15.3,9.0,15.0,True,True,,0.8108,,0.7,18,2.7268,4370.0
+9O0NP,Charades-STA,phone/book/screen,30.8874,a person looks at a book.,0.0,8.3,0.0,12.0,True,True,,0.6917,,1.85,32,2.8779,4558.4
+P4SB9,Charades-STA,hold/pick/put,17.6,person puts the broom up against a wall.,5.4,11.2,5.5,11.0,True,True,,0.9483,,0.15,18,2.7161,4370.3
+120YL,Charades-STA,eat/drink/cook,42.5702,person begins to eat the cookie.,37.0,42.5702,33.0,41.8,True,True,,0.5016,,2.3851,32,2.9609,4558.5
+H032R,Charades-STA,hold/pick/put,22.4186,person throws a towel on the floor.,0.8,6.8,1.0,7.0,True,True,,0.9355,,0.2,24,2.6956,4446.4
+7IPW7,Charades-STA,walk/run/enter,28.4333,a person walks through the doorway.,0.0,6.3,0.0,10.0,True,True,,0.63,,1.85,30,2.8512,4540.2
+M18XP,Charades-STA,open/close,31.2667,person they close the door.,2.5,11.2,3.0,10.0,True,True,,0.8046,,0.85,32,2.7776,4522.5
+7JHW2,Charades-STA,hold/pick/put,20.0667,person sets a laptop computer on a counter.,3.1,8.3,1.0,7.0,True,True,,0.5342,,1.7,22,2.6056,4424.6

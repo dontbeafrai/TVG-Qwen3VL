@@ -1,0 +1,190 @@
+{
+  "overall": {
+    "count": 30,
+    "gt_count": 30,
+    "json_valid_rate": 1.0,
+    "time_valid_rate": 1.0,
+    "mean_latency_sec": 2.3652,
+    "mean_tiou": 0.3781,
+    "R@0.3": 0.6,
+    "R@0.5": 0.4,
+    "R@0.7": 0.1667,
+    "mean_boundary_error_sec": 4.785
+  },
+  "by_moment_duration": {
+    "3-10s": {
+      "count": 20,
+      "gt_count": 20,
+      "json_valid_rate": 1.0,
+      "time_valid_rate": 1.0,
+      "mean_latency_sec": 2.3431,
+      "mean_tiou": 0.3589,
+      "R@0.3": 0.55,
+      "R@0.5": 0.35,
+      "R@0.7": 0.2,
+      "mean_boundary_error_sec": 3.8925
+    },
+    ">10s": {
+      "count": 10,
+      "gt_count": 10,
+      "json_valid_rate": 1.0,
+      "time_valid_rate": 1.0,
+      "mean_latency_sec": 2.4093,
+      "mean_tiou": 0.4164,
+      "R@0.3": 0.7,
+      "R@0.5": 0.5,
+      "R@0.7": 0.1,
+      "mean_boundary_error_sec": 6.57
+    }
+  },
+  "by_video_length": {
+    "<=30s": {
+      "count": 13,
+      "gt_count": 13,
+      "json_valid_rate": 1.0,
+      "time_valid_rate": 1.0,
+      "mean_latency_sec": 2.321,
+      "mean_tiou": 0.3893,
+      "R@0.3": 0.6923,
+      "R@0.5": 0.3846,
+      "R@0.7": 0.1538,
+      "mean_boundary_error_sec": 3.5692
+    },
+    "30-90s": {
+      "count": 17,
+      "gt_count": 17,
+      "json_valid_rate": 1.0,
+      "time_valid_rate": 1.0,
+      "mean_latency_sec": 2.3989,
+      "mean_tiou": 0.3695,
+      "R@0.3": 0.5294,
+      "R@0.5": 0.4118,
+      "R@0.7": 0.1765,
+      "mean_boundary_error_sec": 5.7147
+    }
+  },
+  "by_action_category": {
+    "clean/dress": {
+      "count": 2,
+      "gt_count": 2,
+      "json_valid_rate": 1.0,
+      "time_valid_rate": 1.0,
+      "mean_latency_sec": 2.2629,
+      "mean_tiou": 0.4736,
+      "R@0.3": 0.5,
+      "R@0.5": 0.5,
+      "R@0.7": 0.5,
+      "mean_boundary_error_sec": 3.675
+    },
+    "eat/drink/cook": {
+      "count": 1,
+      "gt_count": 1,
+      "json_valid_rate": 1.0,
+      "time_valid_rate": 1.0,
+      "mean_latency_sec": 2.3062,
+      "mean_tiou": 0.62,
+      "R@0.3": 1.0,
+      "R@0.5": 1.0,
+      "R@0.7": 0.0,
+      "mean_boundary_error_sec": 4.75
+    },
+    "hold/pick/put": {
+      "count": 6,
+      "gt_count": 6,
+      "json_valid_rate": 1.0,
+      "time_valid_rate": 1.0,
+      "mean_latency_sec": 2.3268,
+      "mean_tiou": 0.3159,
+      "R@0.3": 0.5,
+      "R@0.5": 0.3333,
+      "R@0.7": 0.1667,
+      "mean_boundary_error_sec": 5.8083
+    },
+    "light/door/window": {
+      "count": 6,
+      "gt_count": 6,
+      "json_valid_rate": 1.0,
+      "time_valid_rate": 1.0,
+      "mean_latency_sec": 2.331,
+      "mean_tiou": 0.4316,
+      "R@0.3": 1.0,
+      "R@0.5": 0.3333,
+      "R@0.7": 0.1667,
+      "mean_boundary_error_sec": 4.1833
+    },
+    "open/close": {
+      "count": 4,
+      "gt_count": 4,
+      "json_valid_rate": 1.0,
+      "time_valid_rate": 1.0,
+      "mean_latency_sec": 2.3137,
+      "mean_tiou": 0.2268,
+      "R@0.3": 0.25,
+      "R@0.5": 0.0,
+      "R@0.7": 0.0,
+      "mean_boundary_error_sec": 3.425
+    },
+    "other": {
+      "count": 2,
+      "gt_count": 2,
+      "json_valid_rate": 1.0,
+      "time_valid_rate": 1.0,
+      "mean_latency_sec": 2.3606,
+      "mean_tiou": 0.6854,
+      "R@0.3": 1.0,
+      "R@0.5": 1.0,
+      "R@0.7": 0.5,
+      "mean_boundary_error_sec": 1.625
+    },
+    "phone/book/screen": {
+      "count": 1,
+      "gt_count": 1,
+      "json_valid_rate": 1.0,
+      "time_valid_rate": 1.0,
+      "mean_latency_sec": 2.1507,
+      "mean_tiou": 0.0,
+      "R@0.3": 0.0,
+      "R@0.5": 0.0,
+      "R@0.7": 0.0,
+      "mean_boundary_error_sec": 15.95
+    },
+    "sit/stand/lie": {
+      "count": 5,
+      "gt_count": 5,
+      "json_valid_rate": 1.0,
+      "time_valid_rate": 1.0,
+      "mean_latency_sec": 2.5512,
+      "mean_tiou": 0.5238,
+      "R@0.3": 0.8,
+      "R@0.5": 0.8,
+      "R@0.7": 0.2,
+      "mean_boundary_error_sec": 5.71
+    },
+    "walk/run/enter": {
+      "count": 3,
+      "gt_count": 3,
+      "json_valid_rate": 1.0,
+      "time_valid_rate": 1.0,
+      "mean_latency_sec": 2.4311,
+      "mean_tiou": 0.1307,
+      "R@0.3": 0.0,
+      "R@0.5": 0.0,
+      "R@0.7": 0.0,
+      "mean_boundary_error_sec": 3.35
+    }
+  },
+  "by_dataset": {
+    "Charades-STA": {
+      "count": 30,
+      "gt_count": 30,
+      "json_valid_rate": 1.0,
+      "time_valid_rate": 1.0,
+      "mean_latency_sec": 2.3652,
+      "mean_tiou": 0.3781,
+      "R@0.3": 0.6,
+      "R@0.5": 0.4,
+      "R@0.7": 0.1667,
+      "mean_boundary_error_sec": 4.785
+    }
+  }
+}

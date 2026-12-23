@@ -1,0 +1,151 @@
+{
+  "system": {
+    "os_name": "Linux 6.8.0-124-generic",
+    "python_version": "3.12.3",
+    "cuda_available": true,
+    "cuda_version": "12.6",
+    "torch_version": "2.14.1+cu126",
+    "gpu_count": 1,
+    "gpus": [
+      {
+        "index": 0,
+        "name": "NVIDIA GeForce RTX 4090",
+        "total_vram_mb": 24080.9,
+        "free_vram_mb": 23685.8,
+        "used_vram_mb": 395.1,
+        "compute_capability": "8.9",
+        "driver_version": "580.196.07",
+        "supports_bf16": true
+      }
+    ],
+    "disk_free_gb": 154.92,
+    "ram_total_gb": 94.29,
+    "ram_available_gb": 92.74
+  },
+  "packages": [
+    {
+      "name": "torch",
+      "installed": true,
+      "version": "2.14.1+cu126"
+    },
+    {
+      "name": "torchvision",
+      "installed": true,
+      "version": "0.29.1+cu126"
+    },
+    {
+      "name": "transformers",
+      "installed": true,
+      "version": "5.27.1"
+    },
+    {
+      "name": "peft",
+      "installed": true,
+      "version": "0.22.0"
+    },
+    {
+      "name": "trl",
+      "installed": true,
+      "version": "1.20.0"
+    },
+    {
+      "name": "accelerate",
+      "installed": true,
+      "version": "1.16.0"
+    },
+    {
+      "name": "bitsandbytes",
+      "installed": true,
+      "version": "0.51.0"
+    },
+    {
+      "name": "qwen-vl-utils",
+      "installed": true,
+      "version": "installed"
+    },
+    {
+      "name": "av (PyAV)",
+      "installed": true,
+      "version": "19.1.0"
+    },
+    {
+      "name": "opencv-python",
+      "installed": true,
+      "version": "5.1.0"
+    },
+    {
+      "name": "decord",
+      "installed": false,
+      "version": null,
+      "error": "ModuleNotFoundError: No module named 'decord'"
+    },
+    {
+      "name": "Pillow",
+      "installed": true,
+      "version": "13.0.0"
+    },
+    {
+      "name": "numpy",
+      "installed": true,
+      "version": "2.5.5"
+    },
+    {
+      "name": "pandas",
+      "installed": true,
+      "version": "3.1.2"
+    },
+    {
+      "name": "PyYAML",
+      "installed": true,
+      "version": "6.0.5"
+    },
+    {
+      "name": "tensorboard",
+      "installed": true,
+      "version": "2.22.0"
+    },
+    {
+      "name": "datasets",
+      "installed": true,
+      "version": "5.2.0"
+    },
+    {
+      "name": "fastapi",
+      "installed": false,
+      "version": null,
+      "error": "ModuleNotFoundError: No module named 'fastapi'"
+    },
+    {
+      "name": "sqlalchemy",
+      "installed": false,
+      "version": null,
+      "error": "ModuleNotFoundError: No module named 'sqlalchemy'"
+    },
+    {
+      "name": "uvicorn",
+      "installed": false,
+      "version": null,
+      "error": "ModuleNotFoundError: No module named 'uvicorn'"
+    }
+  ],
+  "qwen3_vl_api": {
+    "qwen3_vl_class": true,
+    "auto_image_text_class": true,
+    "qwen3_vl_processor": true,
+    "qwen_vl_utils_process_vision_info": true,
+    "bitsandbytes_available": true,
+    "trl_grpo_trainer": true,
+    "notes": []
+  },
+  "capability_assessment": {
+    "recommended_profile": "cloud",
+    "max_vram_gb": 23.52,
+    "free_vram_gb": 23.13,
+    "can_run_baseline_4bit": true,
+    "can_run_baseline_bf16": true,
+    "can_run_qlora_sft_small": true,
+    "can_run_full_sft": true,
+    "can_run_full_grpo": true,
+    "summary": "GPU has ample VRAM for full BF16 SFT and GRPO."
+  }
+}

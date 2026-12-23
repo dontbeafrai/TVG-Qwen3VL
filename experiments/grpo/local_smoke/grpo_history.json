@@ -1,0 +1,26 @@
+[
+  {
+    "step": 1,
+    "loss": -0.00187,
+    "mean_reward": 0.4564,
+    "mean_iou": 0.2276,
+    "valid_rate": 1.0,
+    "kl": 0.00038,
+    "grad_norm": 1.2511,
+    "lr": 2e-05,
+    "peak_vram_mb": 3109.8,
+    "elapsed_sec": 30.0
+  },
+  {
+    "step": 2,
+    "loss": 0.0005,
+    "mean_reward": 0.5608,
+    "mean_iou": 0.3514,
+    "valid_rate": 1.0,
+    "kl": 0.00424,
+    "grad_norm": 1.8712,
+    "lr": 0.0,
+    "peak_vram_mb": 3157.2,
+    "elapsed_sec": 57.7
+  }
+]

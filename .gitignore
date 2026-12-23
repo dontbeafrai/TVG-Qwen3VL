@@ -1,0 +1,53 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.venv/
+venv/
+env/
+.pytest_cache/
+
+# IDE
+.idea/
+.vscode/
+
+# Logs & caches
+logs/
+*.log
+data/cache/
+wandb/
+
+# Model weights & checkpoints (Plan A: track configs/metrics, not weight blobs)
+checkpoints/baseline/*
+checkpoints/sft/*
+checkpoints/grpo/*
+checkpoints/**/*.safetensors
+checkpoints/**/*.bin
+checkpoints/**/*.pt
+checkpoints/**/*.pth
+!checkpoints/baseline/.gitkeep
+!checkpoints/sft/.gitkeep
+!checkpoints/grpo/.gitkeep
+
+# Base models, raw datasets, videos, uploads, caches & local DB
+data/models/
+data/uploads/
+data/raw/*
+data/videos/*
+data/cache/
+!data/raw/.gitkeep
+!data/videos/.gitkeep
+*.db
+*.sqlite
+*.sqlite3
+
+# Frontend build
+frontend/node_modules/
+frontend/dist/
+
+# Environment / secrets / SSH keys
+.env
+*.local
+*.pem
+*_ed25519*

@@ -1,0 +1,116 @@
+﻿# TVG-Qwen3VL SFT (LoRA Supervised Fine-Tuning) Configuration
+
+project:
+  name: TVG-Qwen3VL-SFT
+  seed: 42
+  output_dir: checkpoints/sft
+  experiment_dir: experiments/sft
+  tensorboard_dir: logs/tensorboard/sft
+
+model:
+  model_id: Qwen/Qwen3-VL-2B-Instruct
+  local_path: data/models/Qwen3-VL-2B-Instruct
+  dtype: bfloat16
+  quantization: none
+  attn_implementation: sdpa
+  gradient_checkpointing: true
+
+lora:
+  enabled: true
+  r: 16
+  lora_alpha: 32
+  lora_dropout: 0.05
+  bias: none
+  # Explicitly target language model attention projections only (freeze ViT & projector)
+  target_modules:
+    - q_proj
+    - k_proj
+    - v_proj
+    - o_proj
+  target_scope: language_model  # language_model | all_linear
+  freeze_vision_encoder: true
+  freeze_projector: true
+  freeze_lm_backbone: true
+
+data:
+  train_manifest: data/splits/charades_sta_train.jsonl
+  val_manifest: data/splits/charades_sta_val.jsonl
+  fps: 1.0
+  min_frames: 4
+  max_frames: 32
+  max_pixels: 128000
+  min_pixels: 32768
+  cache_dir: data/cache/frames
+  num_workers: 2
+
+prompt:
+  template_version: v1
+  language: zh
+  strict_json: true
+  include_duration_hint: true
+  include_frame_timestamps: false  # Qwen3-VL already injects native <t seconds> tokens per temporal patch
+
+training:
+  num_train_epochs: 3
+  per_device_train_batch_size: 1
+  per_device_eval_batch_size: 1
+  gradient_accumulation_steps: 16
+  learning_rate: 1.0e-4
+  weight_decay: 0.01
+  warmup_ratio: 0.05
+  lr_scheduler_type: cosine
+  max_grad_norm: 1.0
+  logging_steps: 10
+  eval_steps: 200
+  save_steps: 200
+  save_total_limit: 3
+  bf16: true
+  fp16: false
+  resume_from_checkpoint: null
+  report_to: tensorboard
+
+profiles:
+  local:
+    model:
+      quantization: 4bit
+      dtype: bfloat16
+      bnb_4bit_compute_dtype: bfloat16
+      bnb_4bit_quant_type: nf4
+      bnb_4bit_use_double_quant: true
+      gradient_checkpointing: true
+    data:
+      max_frames: 10
+      max_pixels: 49152
+      num_workers: 0
+    training:
+      num_train_epochs: 1
+      per_device_train_batch_size: 1
+      gradient_accumulation_steps: 4
+      learning_rate: 1.0e-4
+      logging_steps: 1
+      eval_steps: 50
+      save_steps: 50
+      eval_max_batches: 4
+      bf16: true          # RTX 3060 (Ampere, CC 8.6) supports bf16 natively; avoids fp16 GradScaler
+      fp16: false
+
+  cloud:
+    model:
+      quantization: none
+      dtype: bfloat16
+      gradient_checkpointing: true
+    data:
+      max_frames: 32
+      max_pixels: 128000
+      num_workers: 6
+    training:
+      num_train_epochs: 1
+      per_device_train_batch_size: 1
+      gradient_accumulation_steps: 16
+      learning_rate: 1.0e-4
+      logging_steps: 10
+      eval_steps: 200
+      save_steps: 200
+      eval_max_batches: 80
+      bf16: true
+      fp16: false

@@ -1,0 +1,69 @@
+project:
+  name: TVG-Qwen3VL-SFT
+  seed: 42
+  output_dir: checkpoints\sft\local_smoke
+  experiment_dir: experiments\sft\local_smoke
+  tensorboard_dir: logs/tensorboard/sft
+model:
+  model_id: Qwen/Qwen3-VL-2B-Instruct
+  local_path: data/models/Qwen3-VL-2B-Instruct
+  dtype: bfloat16
+  quantization: 4bit
+  attn_implementation: sdpa
+  gradient_checkpointing: true
+  bnb_4bit_compute_dtype: bfloat16
+  bnb_4bit_quant_type: nf4
+  bnb_4bit_use_double_quant: true
+lora:
+  enabled: true
+  r: 16
+  lora_alpha: 32
+  lora_dropout: 0.05
+  bias: none
+  target_modules:
+  - q_proj
+  - k_proj
+  - v_proj
+  - o_proj
+  target_scope: language_model
+  freeze_vision_encoder: true
+  freeze_projector: true
+  freeze_lm_backbone: true
+data:
+  train_manifest: data/splits/charades_sta_train.jsonl
+  val_manifest: data/splits/charades_sta_val.jsonl
+  fps: 1.0
+  min_frames: 4
+  max_frames: 10
+  max_pixels: 49152
+  min_pixels: 32768
+  cache_dir: data/cache/frames
+  num_workers: 0
+prompt:
+  template_version: v1
+  language: zh
+  strict_json: true
+  include_duration_hint: true
+  include_frame_timestamps: false
+training:
+  num_train_epochs: 1
+  per_device_train_batch_size: 1
+  per_device_eval_batch_size: 1
+  gradient_accumulation_steps: 4
+  learning_rate: 0.0001
+  weight_decay: 0.01
+  warmup_ratio: 0.05
+  lr_scheduler_type: cosine
+  max_grad_norm: 1.0
+  logging_steps: 1
+  eval_steps: 50
+  save_steps: 50
+  save_total_limit: 3
+  bf16: true
+  fp16: false
+  resume_from_checkpoint: null
+  report_to: tensorboard
+  eval_max_batches: 4
+  max_steps: 4
+_profile: local
+_config_path: E:\TVG-Qwen3VL\configs\sft.yaml

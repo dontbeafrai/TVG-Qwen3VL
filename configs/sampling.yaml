@@ -1,0 +1,33 @@
+# TVG-Qwen3VL Frame Sampling Research Configuration
+
+sampling:
+  mode: fixed              # fixed | dynamic
+  default_fps: 1.0
+  fps_candidates:
+    - 0.5
+    - 1.0
+    - 2.0
+    - 4.0
+  min_frames: 4
+  max_frames: 64
+  max_pixels: 128000
+  min_pixels: 32768
+  cache_enabled: true
+  cache_dir: data/cache/frames
+  backend: auto            # auto | av | cv2 | decord
+
+dynamic:
+  coarse_fps: 0.25
+  coarse_min_frames: 6
+  coarse_max_frames: 16
+  fine_fps: 2.0
+  proposal_padding_sec: 3.0
+  max_total_frames: 48
+  coarse_prompt_language: zh
+  # Strictly zero Ground Truth leakage during candidate region proposal
+  allow_gt_proposal: false
+
+experiment:
+  output_dir: experiments/sampling
+  manifest: data/splits/charades_sta_val.jsonl
+  max_samples: null

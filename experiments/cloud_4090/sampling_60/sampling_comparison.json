@@ -1,0 +1,76 @@
+{
+  "manifest": "data/splits/charades_sta_test_eval300.jsonl",
+  "num_samples": 60,
+  "modes": {
+    "fps_0.5": {
+      "count": 60,
+      "gt_count": 60,
+      "json_valid_rate": 1.0,
+      "time_valid_rate": 1.0,
+      "mean_latency_sec": 3.4934,
+      "mean_tiou": 0.5024,
+      "R@0.3": 0.7667,
+      "R@0.5": 0.5333,
+      "R@0.7": 0.2833,
+      "mean_boundary_error_sec": 3.6761,
+      "mean_frames": 16.33,
+      "max_peak_vram_mb": 4455.0
+    },
+    "fps_1.0": {
+      "count": 60,
+      "gt_count": 60,
+      "json_valid_rate": 1.0,
+      "time_valid_rate": 1.0,
+      "mean_latency_sec": 2.8702,
+      "mean_tiou": 0.5303,
+      "R@0.3": 0.8167,
+      "R@0.5": 0.6,
+      "R@0.7": 0.3167,
+      "mean_boundary_error_sec": 3.8655,
+      "mean_frames": 29.63,
+      "max_peak_vram_mb": 4567.5
+    },
+    "fps_2.0": {
+      "count": 60,
+      "gt_count": 60,
+      "json_valid_rate": 1.0,
+      "time_valid_rate": 1.0,
+      "mean_latency_sec": 4.2035,
+      "mean_tiou": 0.5252,
+      "R@0.3": 0.7833,
+      "R@0.5": 0.6167,
+      "R@0.7": 0.35,
+      "mean_boundary_error_sec": 3.453,
+      "mean_frames": 58.6,
+      "max_peak_vram_mb": 5025.1
+    },
+    "fps_4.0": {
+      "count": 60,
+      "gt_count": 60,
+      "json_valid_rate": 1.0,
+      "time_valid_rate": 1.0,
+      "mean_latency_sec": 4.3138,
+      "mean_tiou": 0.5245,
+      "R@0.3": 0.7833,
+      "R@0.5": 0.6333,
+      "R@0.7": 0.35,
+      "mean_boundary_error_sec": 3.508,
+      "mean_frames": 64.0,
+      "max_peak_vram_mb": 5025.1
+    },
+    "dynamic": {
+      "count": 60,
+      "gt_count": 60,
+      "json_valid_rate": 1.0,
+      "time_valid_rate": 1.0,
+      "mean_latency_sec": 6.5523,
+      "mean_tiou": 0.5351,
+      "R@0.3": 0.8333,
+      "R@0.5": 0.6167,
+      "R@0.7": 0.2833,
+      "mean_boundary_error_sec": 3.323,
+      "mean_frames": 52.53,
+      "max_peak_vram_mb": 4792.6
+    }
+  }
+}

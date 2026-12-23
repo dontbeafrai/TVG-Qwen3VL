@@ -1,0 +1,47 @@
+# TVG-Qwen3VL Evaluation Configuration
+
+evaluation:
+  thresholds:
+    - 0.3
+    - 0.5
+    - 0.7
+  primary_metric: R@0.5
+  duration_buckets:
+    - name: short (<3s)
+      min_sec: 0.0
+      max_sec: 3.0
+    - name: medium (3-10s)
+      min_sec: 3.0
+      max_sec: 10.0
+    - name: long (>10s)
+      min_sec: 10.0
+      max_sec: 1.0e9
+  video_length_buckets:
+    - name: <=30s
+      min_sec: 0.0
+      max_sec: 30.0
+    - name: 30-90s
+      min_sec: 30.0
+      max_sec: 90.0
+    - name: >90s
+      min_sec: 90.0
+      max_sec: 1.0e9
+  clamp_out_of_bounds_for_metrics: false
+  export_csv: true
+  export_json: true
+  generate_plots: true
+  output_dir: experiments/evaluation
+
+datasets:
+  charades_sta:
+    protocol: "Single-moment tIoU on Charades-STA official test split"
+    annotations_dir: data/annotations/charades_sta
+    videos_dir: data/videos/charades_sta
+  activitynet_captions:
+    protocol: "Long-video moment tIoU on ActivityNet Captions val_1/val_2 splits"
+    annotations_dir: data/annotations/activitynet_captions
+    videos_dir: data/videos/activitynet_captions
+  qvhighlights:
+    protocol: "Moment retrieval tIoU on QVHighlights val split (multi-window max tIoU noted separately)"
+    annotations_dir: data/annotations/qvhighlights
+    videos_dir: data/videos/qvhighlights

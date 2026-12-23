@@ -1,0 +1,59 @@
+{
+  "dataset": "charades_sta",
+  "source_annotation": "data\\annotations\\charades_sta\\charades_sta_train.txt",
+  "video_check_enabled": true,
+  "leakage_check": {},
+  "train": {
+    "num_annotations": 274,
+    "num_unique_videos": 125,
+    "videos_present_on_disk": 274,
+    "video_duration_sec": {
+      "mean": 30.3,
+      "median": 30.7,
+      "min": 8.74,
+      "max": 66.24
+    },
+    "moment_duration_sec": {
+      "mean": 8.05,
+      "median": 7.25,
+      "min": 3.0,
+      "max": 18.5
+    },
+    "moment_duration_buckets": {
+      "<3s": 0,
+      "3-10s": 212,
+      ">10s": 62
+    },
+    "dropped_count": 0,
+    "dropped_reasons": {}
+  },
+  "val": {
+    "num_annotations": 25,
+    "num_unique_videos": 14,
+    "videos_present_on_disk": 25,
+    "video_duration_sec": {
+      "mean": 31.06,
+      "median": 30.4,
+      "min": 21.67,
+      "max": 47.63
+    },
+    "moment_duration_sec": {
+      "mean": 8.5,
+      "median": 7.0,
+      "min": 4.7,
+      "max": 16.8
+    },
+    "moment_duration_buckets": {
+      "<3s": 0,
+      "3-10s": 16,
+      ">10s": 9
+    },
+    "dropped_count": 0,
+    "dropped_reasons": {}
+  },
+  "dropped_total": 12109,
+  "dropped_breakdown": {
+    "missing_video": 12053,
+    "exceeds_duration": 56
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "final_dir": "checkpoints\\sft\\local_smoke\\final",
+  "global_step": 4,
+  "lora_update_check": {
+    "checked_tensors": 224,
+    "changed_tensors": 224,
+    "max_abs_delta": 9.999997564591467e-05,
+    "updated": true
+  },
+  "best_mean_tiou": -1.0,
+  "final_eval": {
+    "count": 4,
+    "gt_count": 4,
+    "json_valid_rate": 1.0,
+    "time_valid_rate": 1.0,
+    "mean_latency_sec": 0.0,
+    "mean_tiou": 0.5083,
+    "R@0.3": 0.75,
+    "R@0.5": 0.75,
+    "R@0.7": 0.25,
+    "mean_boundary_error_sec": 6.3125,
+    "eval_loss": 0.33238
+  },
+  "trainable_params": {
+    "total_params": 1227984896,
+    "trainable_params": 6422528,
+    "trainable_ratio_pct": 0.523,
+    "breakdown": {
+      "vision_encoder": {
+        "total": 155247616,
+        "trainable": 0
+      },
+      "projector_merger": {
+        "total": 50382848,
+        "trainable": 0
+      },
+      "lora_adapters": {
+        "total": 6422528,
+        "trainable": 6422528
+      },
+      "lm_backbone": {
+        "total": 1015931904,
+        "trainable": 0
+      }
+    }
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "count": 300,
+  "gt_count": 300,
+  "json_valid_rate": 1.0,
+  "time_valid_rate": 1.0,
+  "mean_latency_sec": 2.8815,
+  "mean_tiou": 0.5486,
+  "R@0.3": 0.7933,
+  "R@0.5": 0.6333,
+  "R@0.7": 0.3733,
+  "mean_boundary_error_sec": 3.5234
+}

@@ -1,0 +1,148 @@
+{
+  "system": {
+    "os_name": "Windows 10",
+    "python_version": "3.11.6",
+    "cuda_available": true,
+    "cuda_version": "12.6",
+    "torch_version": "2.14.1+cu126",
+    "gpu_count": 1,
+    "gpus": [
+      {
+        "index": 0,
+        "name": "NVIDIA GeForce RTX 3060 Laptop GPU",
+        "total_vram_mb": 6143.5,
+        "free_vram_mb": 5122.0,
+        "used_vram_mb": 1021.5,
+        "compute_capability": "8.6",
+        "driver_version": "572.83",
+        "supports_bf16": true
+      }
+    ],
+    "disk_free_gb": 238.87,
+    "ram_total_gb": 15.19,
+    "ram_available_gb": 3.38
+  },
+  "packages": [
+    {
+      "name": "torch",
+      "installed": true,
+      "version": "2.14.1+cu126"
+    },
+    {
+      "name": "torchvision",
+      "installed": true,
+      "version": "0.29.1+cu126"
+    },
+    {
+      "name": "transformers",
+      "installed": true,
+      "version": "5.27.1"
+    },
+    {
+      "name": "peft",
+      "installed": true,
+      "version": "0.22.0"
+    },
+    {
+      "name": "trl",
+      "installed": true,
+      "version": "1.20.0"
+    },
+    {
+      "name": "accelerate",
+      "installed": true,
+      "version": "1.16.0"
+    },
+    {
+      "name": "bitsandbytes",
+      "installed": true,
+      "version": "0.51.0"
+    },
+    {
+      "name": "qwen-vl-utils",
+      "installed": true,
+      "version": "installed"
+    },
+    {
+      "name": "av (PyAV)",
+      "installed": true,
+      "version": "18.1.1"
+    },
+    {
+      "name": "opencv-python",
+      "installed": true,
+      "version": "5.1.0"
+    },
+    {
+      "name": "decord",
+      "installed": false,
+      "version": null,
+      "error": "ModuleNotFoundError: No module named 'decord'"
+    },
+    {
+      "name": "Pillow",
+      "installed": true,
+      "version": "13.0.0"
+    },
+    {
+      "name": "numpy",
+      "installed": true,
+      "version": "2.4.6"
+    },
+    {
+      "name": "pandas",
+      "installed": true,
+      "version": "3.1.2"
+    },
+    {
+      "name": "PyYAML",
+      "installed": true,
+      "version": "6.0.5"
+    },
+    {
+      "name": "tensorboard",
+      "installed": true,
+      "version": "2.22.0"
+    },
+    {
+      "name": "datasets",
+      "installed": true,
+      "version": "5.2.0"
+    },
+    {
+      "name": "fastapi",
+      "installed": true,
+      "version": "0.168.3"
+    },
+    {
+      "name": "sqlalchemy",
+      "installed": true,
+      "version": "2.1.10"
+    },
+    {
+      "name": "uvicorn",
+      "installed": true,
+      "version": "0.58.0"
+    }
+  ],
+  "qwen3_vl_api": {
+    "qwen3_vl_class": true,
+    "auto_image_text_class": true,
+    "qwen3_vl_processor": true,
+    "qwen_vl_utils_process_vision_info": true,
+    "bitsandbytes_available": true,
+    "trl_grpo_trainer": true,
+    "notes": []
+  },
+  "capability_assessment": {
+    "recommended_profile": "local",
+    "max_vram_gb": 6.0,
+    "free_vram_gb": 5.0,
+    "can_run_baseline_4bit": true,
+    "can_run_baseline_bf16": false,
+    "can_run_qlora_sft_small": true,
+    "can_run_full_sft": false,
+    "can_run_full_grpo": false,
+    "summary": "Local GPU is suitable for code dev, 4-bit Baseline inference, small-scale debugging, and Web demo deployment (4-bit). Full BF16 SFT, GRPO (G>=4), and full-dataset evals should run on a cloud GPU (>=24GB VRAM, e.g., RTX 4090 / L40S / A100)."
+  }
+}

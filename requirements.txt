@@ -1,0 +1,47 @@
+# TVG-Qwen3VL Dependencies (Python 3.11)
+# Install PyTorch CUDA wheel first, e.g.:
+#   pip install torch torchvision --index-url https://download.pytorch.org/whl/cu126
+
+# --- Core Multimodal LLM & Fine-tuning ---
+transformers>=4.57.0
+accelerate>=1.2.0
+peft>=0.14.0
+trl>=0.15.0
+qwen-vl-utils>=0.0.14
+bitsandbytes>=0.45.0
+datasets>=3.0.0
+huggingface_hub>=0.28.0
+safetensors>=0.4.5
+
+# --- Video & Scientific Processing ---
+av>=12.0.0
+opencv-python-headless>=4.10.0
+Pillow>=10.0.0
+numpy>=1.26.0
+pandas>=2.1.0
+scipy>=1.11.0
+matplotlib>=3.8.0
+scikit-learn>=1.4.0
+
+# --- Config, Logging & Monitoring ---
+PyYAML>=6.0.1
+tensorboard>=2.16.0
+tqdm>=4.66.0
+psutil>=5.9.0
+
+# --- Backend API ---
+fastapi>=0.115.0
+uvicorn[standard]>=0.30.0
+sqlalchemy>=2.0.30
+python-multipart>=0.0.9
+pydantic>=2.7.0
+pymysql>=1.1.0
+
+# --- Testing ---
+pytest>=8.0.0
+httpx>=0.27.0
+
+# --- Optional (Linux/Cloud GPU) ---
+# decord>=0.6.0
+# flash-attn>=2.7.0
+# wandb>=0.18.0

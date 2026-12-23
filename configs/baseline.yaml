@@ -1,0 +1,90 @@
+﻿# TVG-Qwen3VL Baseline Configuration
+# Supports switching hardware profile via --profile local|cloud
+
+project:
+  name: TVG-Qwen3VL
+  seed: 42
+  output_dir: experiments/baseline
+
+model:
+  model_id: Qwen/Qwen3-VL-2B-Instruct
+  # Optional local path or ModelScope fallback; leave null to load from HF Hub
+  local_path: data/models/Qwen3-VL-2B-Instruct
+  cache_dir: null
+  attn_implementation: sdpa  # sdpa | eager | flash_attention_2
+  # Default (overridden by profiles below)
+  dtype: bfloat16
+  quantization: none  # none | 4bit | 8bit
+  device_map: auto
+
+video:
+  input_mode: custom_frames  # custom_frames (exact PTS timestamps) | native_qwen
+  fps: 1.0                   # 0.5 | 1.0 | 2.0 | 4.0
+  min_frames: 4
+  max_frames: 64
+  max_pixels: 128000         # ~357x357 per frame; safe for 6-8GB GPUs
+  min_pixels: 32768
+  cache_enabled: true
+  cache_dir: data/cache/frames
+  backend: auto              # auto | av | cv2 | decord
+
+prompt:
+  template_version: v1
+  language: zh               # zh | en
+  strict_json: true
+  include_duration_hint: true
+  include_frame_timestamps: false  # Qwen3-VL already injects native <t seconds> tokens per temporal patch
+
+generation:
+  max_new_tokens: 128
+  do_sample: false
+  temperature: 0.0
+  top_p: 1.0
+  repetition_penalty: 1.0
+
+inference:
+  batch_size: 1
+  clamp_to_duration: false   # Keep raw outputs for accurate error auditing; log clamped separately
+  save_predictions: true
+  save_raw_output: true
+
+# Hardware-specific profile overrides
+profiles:
+  local:
+    # Tuned for local RTX 3060 Laptop GPU (6GB VRAM, ~4GB free with desktop apps)
+    model:
+      dtype: bfloat16        # Ampere (CC 8.6) supports bf16 natively; aligns with bnb_4bit_compute_dtype
+      quantization: 4bit     # NF4 4-bit drops weights from ~4.0GB to ~1.4GB
+      attn_implementation: sdpa
+      device_map: auto
+      bnb_4bit_compute_dtype: bfloat16
+      bnb_4bit_quant_type: nf4
+      bnb_4bit_use_double_quant: true
+      low_cpu_mem_usage: true
+    video:
+      fps: 1.0
+      max_frames: 16
+      max_pixels: 65536      # ~256x256 per frame (8x8 patches = 64 tokens per temporal pair)
+      min_pixels: 16384
+    generation:
+      max_new_tokens: 96
+    inference:
+      batch_size: 1
+
+  cloud:
+    # Tuned for cloud GPU (RTX 4090 24GB / A100 40GB-80GB / L40S 48GB)
+    model:
+      dtype: bfloat16
+      quantization: none
+      attn_implementation: sdpa  # switch to flash_attention_2 if flash-attn installed
+      device_map: cuda:0
+      low_cpu_mem_usage: true
+    video:
+      fps: 1.0
+      max_frames: 32
+      max_pixels: 128000     # ~357x357 per frame
+      min_pixels: 32768
+    generation:
+      max_new_tokens: 128
+    inference:
+      batch_size: 1

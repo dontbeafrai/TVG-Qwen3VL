@@ -1,0 +1,47 @@
+{
+  "final_dir": "checkpoints/sft/cloud_bf16/final",
+  "global_step": 611,
+  "lora_update_check": {
+    "checked_tensors": 224,
+    "changed_tensors": 112,
+    "max_abs_delta": 3.333332415422774e-06,
+    "updated": true
+  },
+  "best_mean_tiou": 0.4471,
+  "final_eval": {
+    "count": 80,
+    "gt_count": 80,
+    "json_valid_rate": 1.0,
+    "time_valid_rate": 1.0,
+    "mean_latency_sec": 0.0,
+    "mean_tiou": 0.4295,
+    "R@0.3": 0.65,
+    "R@0.5": 0.525,
+    "R@0.7": 0.1875,
+    "mean_boundary_error_sec": 5.8952,
+    "eval_loss": 0.35915
+  },
+  "trainable_params": {
+    "total_params": 2133954560,
+    "trainable_params": 6422528,
+    "trainable_ratio_pct": 0.301,
+    "breakdown": {
+      "vision_encoder": {
+        "total": 306242560,
+        "trainable": 0
+      },
+      "projector_merger": {
+        "total": 100714496,
+        "trainable": 0
+      },
+      "lora_adapters": {
+        "total": 6422528,
+        "trainable": 6422528
+      },
+      "lm_backbone": {
+        "total": 1720574976,
+        "trainable": 0
+      }
+    }
+  }
+}

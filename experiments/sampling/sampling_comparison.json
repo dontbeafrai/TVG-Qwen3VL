@@ -1,0 +1,62 @@
+{
+  "manifest": "data\\splits\\charades_sta_test.jsonl",
+  "num_samples": 10,
+  "modes": {
+    "fps_0.5": {
+      "count": 10,
+      "gt_count": 10,
+      "json_valid_rate": 1.0,
+      "time_valid_rate": 1.0,
+      "mean_latency_sec": 2.7758,
+      "mean_tiou": 0.2605,
+      "R@0.3": 0.2,
+      "R@0.5": 0.2,
+      "R@0.7": 0.0,
+      "mean_boundary_error_sec": 3.645,
+      "mean_frames": 14.8,
+      "max_peak_vram_mb": 1700.3
+    },
+    "fps_1.0": {
+      "count": 10,
+      "gt_count": 10,
+      "json_valid_rate": 1.0,
+      "time_valid_rate": 1.0,
+      "mean_latency_sec": 2.3799,
+      "mean_tiou": 0.2271,
+      "R@0.3": 0.2,
+      "R@0.5": 0.2,
+      "R@0.7": 0.0,
+      "mean_boundary_error_sec": 3.8,
+      "mean_frames": 16.0,
+      "max_peak_vram_mb": 1700.3
+    },
+    "fps_2.0": {
+      "count": 10,
+      "gt_count": 10,
+      "json_valid_rate": 1.0,
+      "time_valid_rate": 1.0,
+      "mean_latency_sec": 2.592,
+      "mean_tiou": 0.2271,
+      "R@0.3": 0.2,
+      "R@0.5": 0.2,
+      "R@0.7": 0.0,
+      "mean_boundary_error_sec": 3.8,
+      "mean_frames": 16.0,
+      "max_peak_vram_mb": 1700.3
+    },
+    "dynamic": {
+      "count": 10,
+      "gt_count": 10,
+      "json_valid_rate": 1.0,
+      "time_valid_rate": 1.0,
+      "mean_latency_sec": 4.9408,
+      "mean_tiou": 0.3764,
+      "R@0.3": 0.7,
+      "R@0.5": 0.2,
+      "R@0.7": 0.1,
+      "mean_boundary_error_sec": 3.03,
+      "mean_frames": 33.0,
+      "max_peak_vram_mb": 1725.8
+    }
+  }
+}

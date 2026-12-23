@@ -1,0 +1,31 @@
+﻿video_id,dataset,action_category,duration,query,gt_start,gt_end,pred_start,pred_end,json_valid,time_valid,error_type,tiou,qvh_multi_window_tiou,mean_boundary_error_sec,num_frames,latency_sec,peak_vram_mb
+V1WN7,Charades-STA,sit/stand/lie,36.0333,person sitting on bed.,0.0,15.9,0.0,10.0,True,True,,0.6289,,2.95,16,3.5439,1698.9
+V1WN7,Charades-STA,clean/dress,36.0333,a person is dressing.,0.0,14.4,0.0,2.0,True,True,,0.1389,,6.2,16,2.2281,1698.9
+V1WN7,Charades-STA,sit/stand/lie,36.0333,person sitting on their bed.,0.0,15.9,0.0,10.0,True,True,,0.6289,,2.95,16,2.2497,1700.3
+I7AS7,Charades-STA,walk/run/enter,30.6059,a person runs through a doorway.,0.0,5.1,0.0,1.0,True,True,,0.1961,,2.05,16,2.5307,1688.5
+I7AS7,Charades-STA,walk/run/enter,30.6059,a person runs into the dining room.,0.0,5.1,0.0,1.0,True,True,,0.1961,,2.05,16,2.3935,1688.6
+I7AS7,Charades-STA,open/close,30.6059,the person opens the bag.,0.5,6.4,5.0,10.0,True,True,,0.1474,,4.05,16,2.3821,1688.2
+J48N6,Charades-STA,hold/pick/put,30.7333,the person was putting the bag into the cabinet.,14.6,21.2,15.0,20.0,True,True,,0.7576,,0.8,16,2.4095,1688.7
+1ZWPP,Charades-STA,other,23.3924,a person is smiling in the mirror of their bathroom.,2.6,7.7,0.0,10.0,True,True,,0.51,,2.45,16,2.4204,1688.7
+1ZWPP,Charades-STA,open/close,23.3924,person opens the door.,13.0,19.4,18.4,22.0,True,True,,0.1111,,4.0,16,2.247,1688.2
+1ZWPP,Charades-STA,open/close,23.3924,person they open the door.,13.0,19.4,18.0,22.0,True,True,,0.1556,,3.8,16,2.4372,1688.2
+HSEH1,Charades-STA,light/door/window,31.2667,person is fixing a light bulb.,10.0,22.6,1.1,17.0,True,True,,0.3256,,7.25,16,2.3382,1688.5
+HSEH1,Charades-STA,light/door/window,31.2667,a person is fixing a light on the room.,10.0,22.6,1.1,25.4,True,True,,0.5185,,5.85,16,2.2529,1690.7
+HSEH1,Charades-STA,light/door/window,31.2667,a person is fixing a light.,10.0,22.6,1.1,17.0,True,True,,0.3256,,7.25,16,2.2962,1690.6
+V0ZD9,Charades-STA,eat/drink/cook,37.8158,person washes a cup.,0.5,16.0,0.0,25.0,True,True,,0.62,,4.75,16,2.3062,1690.6
+VCYH8,Charades-STA,light/door/window,27.5259,person turns off the light as they're leaving.,18.2,23.8,17.8,20.0,True,True,,0.3,,2.1,16,2.3547,1690.7
+VCYH8,Charades-STA,light/door/window,27.5259,person turns off a light.,18.2,23.8,17.8,20.0,True,True,,0.3,,2.1,16,2.3634,1689.3
+9LWQ6,Charades-STA,clean/dress,22.7,a person undresses.,0.0,9.7,0.0,12.0,True,True,,0.8083,,1.15,16,2.2977,1698.8
+9LWQ6,Charades-STA,hold/pick/put,22.7,person takes their shoes off.,11.0,21.0,10.0,15.0,True,True,,0.3636,,3.5,16,2.4112,1698.9
+9LWQ6,Charades-STA,hold/pick/put,22.7,person takes off their shoes.,11.0,21.0,10.0,18.0,True,True,,0.6364,,2.0,16,2.3696,1698.9
+9LWQ6,Charades-STA,sit/stand/lie,22.7,person puts the clothes on the bed.,1.1,10.0,0.0,12.0,True,True,,0.7417,,1.55,16,2.2537,1699.2
+2OREK,Charades-STA,light/door/window,30.2333,looking out the window in a curious manner.,11.5,17.6,12.0,17.0,True,True,,0.8197,,0.55,16,2.3809,1699.5
+DU416,Charades-STA,hold/pick/put,30.6333,person holding a bag.,7.9,18.0,0.0,10.0,True,True,,0.1167,,7.95,16,2.3296,1688.2
+NI15V,Charades-STA,hold/pick/put,30.6333,person holding a towel in the other hand.,13.5,19.5,0.0,1.0,True,True,,0.0,,16.0,16,2.2231,1688.5
+NI15V,Charades-STA,walk/run/enter,30.6333,the person in the doorway walks away holding the towel.,18.5,25.4,14.0,18.0,True,True,,0.0,,5.95,16,2.369,1688.6
+LSFJG,Charades-STA,hold/pick/put,24.6667,a person puts on a pair of shoes.,1.8,9.4,0.0,2.0,True,True,,0.0213,,4.6,16,2.2179,1700.5
+LSFJG,Charades-STA,phone/book/screen,24.6667,person start watching themselves in a mirror.,13.3,20.6,0.0,2.0,True,True,,0.0,,15.95,16,2.1507,1700.4
+TUJF4,Charades-STA,open/close,29.4294,a person opens a door.,0.9,8.2,3.4,7.0,True,True,,0.4932,,1.85,16,2.1884,1700.2
+TUJF4,Charades-STA,sit/stand/lie,29.4294,person takes a pair of shoes from under a chair.,14.9,21.9,17.5,22.0,True,True,,0.6197,,1.35,16,2.461,1701.6
+KWZSA,Charades-STA,sit/stand/lie,30.1667,a person was sitting at a table.,13.4,28.1,0.0,2.0,True,True,,0.0,,19.75,16,2.2476,1688.4
+KWZSA,Charades-STA,other,30.1667,person begins tidying the table.,15.1,26.5,15.0,25.0,True,True,,0.8609,,0.8,16,2.3009,1688.3

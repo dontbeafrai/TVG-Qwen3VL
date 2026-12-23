@@ -1,0 +1,47 @@
+{
+  "final_dir": "checkpoints/grpo/cloud_composite/final",
+  "global_step": 20,
+  "scheme": "composite",
+  "group_size": 4,
+  "lora_update_check": {
+    "checked_tensors": 224,
+    "changed_tensors": 224,
+    "max_abs_delta": 2.000480890274048e-05,
+    "updated": true
+  },
+  "param_stats": {
+    "total_params": 2140377088,
+    "trainable_params": 6422528,
+    "trainable_ratio_pct": 0.3001,
+    "breakdown": {
+      "vision_encoder": {
+        "total": 306242560,
+        "trainable": 0
+      },
+      "projector_merger": {
+        "total": 100714496,
+        "trainable": 0
+      },
+      "lora_adapters": {
+        "total": 12845056,
+        "trainable": 6422528
+      },
+      "lm_backbone": {
+        "total": 1720574976,
+        "trainable": 0
+      }
+    }
+  },
+  "eval_summary": {
+    "count": 50,
+    "gt_count": 50,
+    "json_valid_rate": 1.0,
+    "time_valid_rate": 1.0,
+    "mean_latency_sec": 0.0,
+    "mean_tiou": 0.3939,
+    "R@0.3": 0.64,
+    "R@0.5": 0.4,
+    "R@0.7": 0.18,
+    "mean_boundary_error_sec": 6.689
+  }
+}

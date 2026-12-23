@@ -1,0 +1,98 @@
+﻿# TVG-Qwen3VL GRPO Reinforcement Learning Configuration
+
+project:
+  name: TVG-Qwen3VL-GRPO
+  seed: 42
+  output_dir: checkpoints/grpo
+  experiment_dir: experiments/grpo
+  tensorboard_dir: logs/tensorboard/grpo
+
+model:
+  model_id: Qwen/Qwen3-VL-2B-Instruct
+  local_path: data/models/Qwen3-VL-2B-Instruct
+  sft_adapter_path: checkpoints/sft/final
+  dtype: bfloat16
+  quantization: none
+  attn_implementation: sdpa
+  gradient_checkpointing: true
+
+lora:
+  enabled: true
+  r: 16
+  lora_alpha: 32
+  lora_dropout: 0.05
+  target_modules:
+    - q_proj
+    - k_proj
+    - v_proj
+    - o_proj
+  target_scope: language_model
+
+reward:
+  # Preset: iou_only | iou_boundary | composite
+  scheme: composite
+  weights:
+    iou: 0.6
+    boundary: 0.2
+    format: 0.1
+    valid: 0.1
+  invalid_penalty: -0.5
+  duplicate_penalty: 0.05
+
+grpo:
+  group_size: 4
+  temperature: 0.9
+  top_p: 0.95
+  max_completion_length: 96
+  beta_kl: 0.04
+  epsilon_clip: 0.2
+  learning_rate: 2.0e-5
+  weight_decay: 0.01
+  warmup_ratio: 0.05
+  max_grad_norm: 1.0
+  num_train_epochs: 1
+  per_device_train_batch_size: 1
+  gradient_accumulation_steps: 8
+  logging_steps: 5
+  eval_steps: 100
+  save_steps: 100
+  save_total_limit: 3
+  advantage_eps: 1.0e-4
+  # TRL adapter mode: custom (exact multimodal video control) | trl_auto
+  trainer_backend: custom
+
+data:
+  train_manifest: data/splits/charades_sta_train.jsonl
+  val_manifest: data/splits/charades_sta_val.jsonl
+  fps: 1.0
+  min_frames: 4
+  max_frames: 32
+  max_pixels: 128000
+  min_pixels: 32768
+  cache_dir: data/cache/frames
+
+profiles:
+  local:
+    model:
+      quantization: 4bit
+      dtype: bfloat16
+    grpo:
+      group_size: 4
+      max_completion_length: 64
+      gradient_accumulation_steps: 4
+    data:
+      max_frames: 12
+      max_pixels: 49152
+
+  cloud:
+    model:
+      quantization: none
+      dtype: bfloat16
+    grpo:
+      group_size: 4
+      max_completion_length: 96
+      gradient_accumulation_steps: 8
+      eval_max_samples: 100
+    data:
+      max_frames: 24
+      max_pixels: 98304

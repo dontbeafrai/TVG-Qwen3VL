@@ -1,0 +1,63 @@
+{
+  "baseline": {
+    "count": 300,
+    "gt_count": 300,
+    "json_valid_rate": 1.0,
+    "time_valid_rate": 0.9567,
+    "mean_latency_sec": 3.097,
+    "mean_tiou": 0.2695,
+    "R@0.3": 0.4233,
+    "R@0.5": 0.24,
+    "R@0.7": 0.11,
+    "mean_boundary_error_sec": 7.1339
+  },
+  "sft": {
+    "count": 300,
+    "gt_count": 300,
+    "json_valid_rate": 1.0,
+    "time_valid_rate": 1.0,
+    "mean_latency_sec": 2.8767,
+    "mean_tiou": 0.5315,
+    "R@0.3": 0.78,
+    "R@0.5": 0.5933,
+    "R@0.7": 0.3733,
+    "mean_boundary_error_sec": 3.492
+  },
+  "grpo_iou_only": {
+    "count": 300,
+    "gt_count": 300,
+    "json_valid_rate": 1.0,
+    "time_valid_rate": 0.9967,
+    "mean_latency_sec": 2.8705,
+    "mean_tiou": 0.5527,
+    "R@0.3": 0.8067,
+    "R@0.5": 0.6467,
+    "R@0.7": 0.3833,
+    "mean_boundary_error_sec": 3.4984
+  },
+  "grpo_iou_boundary": {
+    "count": 300,
+    "gt_count": 300,
+    "json_valid_rate": 1.0,
+    "time_valid_rate": 0.9967,
+    "mean_latency_sec": 3.0712,
+    "mean_tiou": 0.5504,
+    "R@0.3": 0.8033,
+    "R@0.5": 0.6433,
+    "R@0.7": 0.3833,
+    "mean_boundary_error_sec": 3.5051
+  },
+  "grpo_composite": {
+    "count": 300,
+    "gt_count": 300,
+    "json_valid_rate": 1.0,
+    "time_valid_rate": 1.0,
+    "mean_latency_sec": 2.8815,
+    "mean_tiou": 0.5486,
+    "R@0.3": 0.7933,
+    "R@0.5": 0.6333,
+    "R@0.7": 0.3733,
+    "mean_boundary_error_sec": 3.5234
+  },
+  "best_grpo": "GRPO (iou_only)"
+}

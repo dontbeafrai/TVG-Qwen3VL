@@ -1,0 +1,202 @@
+{
+  "overall": {
+    "count": 300,
+    "gt_count": 300,
+    "json_valid_rate": 1.0,
+    "time_valid_rate": 1.0,
+    "mean_latency_sec": 2.8767,
+    "mean_tiou": 0.5315,
+    "R@0.3": 0.78,
+    "R@0.5": 0.5933,
+    "R@0.7": 0.3733,
+    "mean_boundary_error_sec": 3.492
+  },
+  "by_moment_duration": {
+    "<3s": {
+      "count": 1,
+      "gt_count": 1,
+      "json_valid_rate": 1.0,
+      "time_valid_rate": 1.0,
+      "mean_latency_sec": 2.7877,
+      "mean_tiou": 0.0778,
+      "R@0.3": 0.0,
+      "R@0.5": 0.0,
+      "R@0.7": 0.0,
+      "mean_boundary_error_sec": 4.15
+    },
+    "3-10s": {
+      "count": 247,
+      "gt_count": 247,
+      "json_valid_rate": 1.0,
+      "time_valid_rate": 1.0,
+      "mean_latency_sec": 2.872,
+      "mean_tiou": 0.5386,
+      "R@0.3": 0.7895,
+      "R@0.5": 0.6113,
+      "R@0.7": 0.3887,
+      "mean_boundary_error_sec": 3.1268
+    },
+    ">10s": {
+      "count": 52,
+      "gt_count": 52,
+      "json_valid_rate": 1.0,
+      "time_valid_rate": 1.0,
+      "mean_latency_sec": 2.9008,
+      "mean_tiou": 0.5061,
+      "R@0.3": 0.75,
+      "R@0.5": 0.5192,
+      "R@0.7": 0.3077,
+      "mean_boundary_error_sec": 5.2143
+    }
+  },
+  "by_video_length": {
+    "<=30s": {
+      "count": 107,
+      "gt_count": 107,
+      "json_valid_rate": 1.0,
+      "time_valid_rate": 1.0,
+      "mean_latency_sec": 2.8226,
+      "mean_tiou": 0.5646,
+      "R@0.3": 0.8131,
+      "R@0.5": 0.6262,
+      "R@0.7": 0.4579,
+      "mean_boundary_error_sec": 2.224
+    },
+    "30-90s": {
+      "count": 193,
+      "gt_count": 193,
+      "json_valid_rate": 1.0,
+      "time_valid_rate": 1.0,
+      "mean_latency_sec": 2.9067,
+      "mean_tiou": 0.5131,
+      "R@0.3": 0.7617,
+      "R@0.5": 0.5751,
+      "R@0.7": 0.3264,
+      "mean_boundary_error_sec": 4.195
+    }
+  },
+  "by_action_category": {
+    "clean/dress": {
+      "count": 12,
+      "gt_count": 12,
+      "json_valid_rate": 1.0,
+      "time_valid_rate": 1.0,
+      "mean_latency_sec": 2.8914,
+      "mean_tiou": 0.4463,
+      "R@0.3": 0.6667,
+      "R@0.5": 0.5,
+      "R@0.7": 0.1667,
+      "mean_boundary_error_sec": 6.0139
+    },
+    "eat/drink/cook": {
+      "count": 33,
+      "gt_count": 33,
+      "json_valid_rate": 1.0,
+      "time_valid_rate": 1.0,
+      "mean_latency_sec": 2.8814,
+      "mean_tiou": 0.5524,
+      "R@0.3": 0.7879,
+      "R@0.5": 0.5758,
+      "R@0.7": 0.3636,
+      "mean_boundary_error_sec": 3.808
+    },
+    "hold/pick/put": {
+      "count": 97,
+      "gt_count": 97,
+      "json_valid_rate": 1.0,
+      "time_valid_rate": 1.0,
+      "mean_latency_sec": 2.8885,
+      "mean_tiou": 0.4869,
+      "R@0.3": 0.732,
+      "R@0.5": 0.5464,
+      "R@0.7": 0.3196,
+      "mean_boundary_error_sec": 3.912
+    },
+    "light/door/window": {
+      "count": 15,
+      "gt_count": 15,
+      "json_valid_rate": 1.0,
+      "time_valid_rate": 1.0,
+      "mean_latency_sec": 2.9784,
+      "mean_tiou": 0.6278,
+      "R@0.3": 0.8667,
+      "R@0.5": 0.7333,
+      "R@0.7": 0.4667,
+      "mean_boundary_error_sec": 2.47
+    },
+    "open/close": {
+      "count": 75,
+      "gt_count": 75,
+      "json_valid_rate": 1.0,
+      "time_valid_rate": 1.0,
+      "mean_latency_sec": 2.8439,
+      "mean_tiou": 0.5703,
+      "R@0.3": 0.84,
+      "R@0.5": 0.6667,
+      "R@0.7": 0.4267,
+      "mean_boundary_error_sec": 2.9253
+    },
+    "other": {
+      "count": 15,
+      "gt_count": 15,
+      "json_valid_rate": 1.0,
+      "time_valid_rate": 1.0,
+      "mean_latency_sec": 2.901,
+      "mean_tiou": 0.3767,
+      "R@0.3": 0.6,
+      "R@0.5": 0.3333,
+      "R@0.7": 0.3333,
+      "mean_boundary_error_sec": 4.39
+    },
+    "phone/book/screen": {
+      "count": 10,
+      "gt_count": 10,
+      "json_valid_rate": 1.0,
+      "time_valid_rate": 1.0,
+      "mean_latency_sec": 2.8827,
+      "mean_tiou": 0.6078,
+      "R@0.3": 0.9,
+      "R@0.5": 0.7,
+      "R@0.7": 0.5,
+      "mean_boundary_error_sec": 3.37
+    },
+    "sit/stand/lie": {
+      "count": 28,
+      "gt_count": 28,
+      "json_valid_rate": 1.0,
+      "time_valid_rate": 1.0,
+      "mean_latency_sec": 2.8635,
+      "mean_tiou": 0.5589,
+      "R@0.3": 0.7857,
+      "R@0.5": 0.6071,
+      "R@0.7": 0.3929,
+      "mean_boundary_error_sec": 3.0486
+    },
+    "walk/run/enter": {
+      "count": 15,
+      "gt_count": 15,
+      "json_valid_rate": 1.0,
+      "time_valid_rate": 1.0,
+      "mean_latency_sec": 2.8368,
+      "mean_tiou": 0.6044,
+      "R@0.3": 0.8667,
+      "R@0.5": 0.6667,
+      "R@0.7": 0.4667,
+      "mean_boundary_error_sec": 1.93
+    }
+  },
+  "by_dataset": {
+    "Charades-STA": {
+      "count": 300,
+      "gt_count": 300,
+      "json_valid_rate": 1.0,
+      "time_valid_rate": 1.0,
+      "mean_latency_sec": 2.8767,
+      "mean_tiou": 0.5315,
+      "R@0.3": 0.78,
+      "R@0.5": 0.5933,
+      "R@0.7": 0.3733,
+      "mean_boundary_error_sec": 3.492
+    }
+  }
+}

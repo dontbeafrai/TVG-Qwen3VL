@@ -1,0 +1,45 @@
+project:
+  name: TVG-Qwen3VL
+  seed: 42
+  output_dir: experiments/baseline
+model:
+  model_id: Qwen/Qwen3-VL-2B-Instruct
+  local_path: data/models/Qwen3-VL-2B-Instruct
+  cache_dir: null
+  attn_implementation: sdpa
+  dtype: bfloat16
+  quantization: 4bit
+  device_map: auto
+  bnb_4bit_compute_dtype: bfloat16
+  bnb_4bit_quant_type: nf4
+  bnb_4bit_use_double_quant: true
+  low_cpu_mem_usage: true
+video:
+  input_mode: custom_frames
+  fps: 1.0
+  min_frames: 4
+  max_frames: 16
+  max_pixels: 65536
+  min_pixels: 16384
+  cache_enabled: true
+  cache_dir: data/cache/frames
+  backend: auto
+prompt:
+  template_version: v1
+  language: zh
+  strict_json: true
+  include_duration_hint: true
+  include_frame_timestamps: false
+generation:
+  max_new_tokens: 96
+  do_sample: false
+  temperature: 0.0
+  top_p: 1.0
+  repetition_penalty: 1.0
+inference:
+  batch_size: 1
+  clamp_to_duration: false
+  save_predictions: true
+  save_raw_output: true
+_profile: local
+_config_path: E:\TVG-Qwen3VL\configs\baseline.yaml
